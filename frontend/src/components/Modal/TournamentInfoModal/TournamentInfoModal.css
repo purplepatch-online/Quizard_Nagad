@@ -1,0 +1,14 @@
+.refundBtn{
+  color: #1600ac;
+  border: 1px solid #1600ac;
+  border-radius: 5px;
+}
+
+.modalContentTournamentInfoModal{
+  border-radius: 16px;
+  width: 94%;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #EDEDED;
+  overflow: hidden;
+}

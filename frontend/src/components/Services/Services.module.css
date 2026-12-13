@@ -1,0 +1,95 @@
+.servicesContainer {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  padding: 16px 16px 100px;
+  max-width: 800px;
+  margin: 0 auto;
+  background: #fafafa;
+}
+
+.serviceCard {
+  border: 1px solid #ebebeb;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+  text-align: center;
+  transition: all 0.25s ease;
+  position: relative;
+  background: #ffffff;
+}
+
+.serviceCard:hover {
+  transform: translateY(-3px);
+  border-color: #d4d4d4;
+  box-shadow: 0 8px 16px -4px rgba(0, 0, 0, 0.12);
+}
+
+.imageContainer {
+  position: relative;
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+}
+
+.serviceImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.serviceCard h3 {
+  margin: 12px 0 8px;
+  font-size: 1.05em;
+  color: #0f172a;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  font-family: var(--font-li-ador), sans-serif;
+}
+
+.serviceActions {
+  display: flex;
+  justify-content: space-around;
+  padding: 10px;
+  background: #fafafa;
+  border-top: 1px solid #ebebeb;
+  gap: 6px;
+}
+
+.detailsButton,
+.playButton,
+.subscribeButton {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  font-size: 0.85em;
+  font-weight: 700;
+  color: #ffffff;
+  transition: all 0.2s ease;
+  font-family: var(--font-noto-bengali), sans-serif;
+}
+
+.detailsButton {
+  background: #171717;
+}
+
+.detailsButton:hover {
+  transform: scale(1.04);
+}
+
+.playButton {
+  background: #0070f3;
+}
+
+.playButton:hover {
+  transform: scale(1.04);
+}
+
+.subscribeButton {
+  background: #171717;
+}
+
+.subscribeButton:hover {
+  transform: scale(1.04);
+}

@@ -1,0 +1,171 @@
+name: Backend CI/CD
+
+on:
+  push:
+    branches:
+      - main       # Production Live Deploy
+      - tamaldfg   # Staging Deploy
+  workflow_dispatch:
+    inputs:
+      target_env:
+        description: 'Target Environment'
+        required: true
+        default: 'staging'
+        type: choice
+        options:
+          - staging
+          - live
+
+jobs:
+  test-staging:
+    name: Run Staging Tests
+    if: github.ref == 'refs/heads/tamaldfg' || (github.event_name == 'workflow_dispatch' && inputs.target_env == 'staging')
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgrespassword
+          POSTGRES_DB: pp_quiz_portal_stage
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+      redis:
+        image: redis:7-alpine
+        ports:
+          - 6379:6379
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.2
+
+      - name: Install Dependencies
+        run: bun install
+
+      - name: Initialize Staging Test Database
+        env:
+          DATABASE_URL: postgres://postgres:postgrespassword@localhost:5432/pp_quiz_portal_stage
+          TEST_DATABASE_URL: postgres://postgres:postgrespassword@localhost:5432/pp_quiz_portal_stage
+        run: bun run scripts/initTestDb.ts
+
+      - name: Run Full Staging Test Suite (Read, Write, Update, Delete)
+        env:
+          DATABASE_URL: postgres://postgres:postgrespassword@localhost:5432/pp_quiz_portal_stage
+          TEST_DATABASE_URL: postgres://postgres:postgrespassword@localhost:5432/pp_quiz_portal_stage
+          REDIS_URL: redis://localhost:6379
+          NODE_ENV: test
+          ENABLE_DAILY_WINNER_SCHEDULER: 'false'
+          ENABLE_WEEKLY_WINNER_SCHEDULER: 'false'
+          ENABLE_CONTENT_PUBLISH_SCHEDULER: 'false'
+          ENABLE_CONTENT_CLICK_SCHEDULER: 'false'
+          ENABLE_CAMPAIGN_WORKER: 'false'
+          ENABLE_SOURCE_EXTRACTION_RESUME: 'false'
+        run: bun test --timeout 30000
+
+  deploy-staging:
+    name: Deploy to Staging (dotnet.quizard.live)
+    needs: test-staging
+    if: github.ref == 'refs/heads/tamaldfg' || (github.event_name == 'workflow_dispatch' && inputs.target_env == 'staging')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup SSH Agent
+        uses: webfactory/ssh-agent@v0.9.0
+        with:
+          ssh-private-key: ${{ secrets.SSH_PRIVATE_KEY }}
+
+      - name: Add Known Hosts
+        run: |
+          mkdir -p ~/.ssh
+          ssh-keyscan -H ${{ secrets.SSH_HOST }} >> ~/.ssh/known_hosts
+
+      - name: Deploy to Staging Directory
+        run: |
+          rsync -avz --delete \
+            --exclude="node_modules" \
+            --exclude=".git" \
+            --exclude=".env*" \
+            --exclude="*.log" \
+            --exclude="deploy*.sh" \
+            --exclude="codex-session*.md" \
+            ./ ${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }}:/var/www/QuizardBackend/
+
+          ssh ${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }} "
+            cd /var/www/QuizardBackend && \
+            /usr/local/bin/bun install && \
+            /usr/local/bin/bun --env-file=.env run scripts/migratePasskey.ts && \
+            /usr/local/bin/bun --env-file=.env run scripts/migrateWinnerPrizes.ts && \
+            /usr/local/bin/bun --env-file=.env run scripts/migrateReportEmails.ts && \
+            /usr/local/bin/bun --env-file=.env run scripts/migrateCampaignServiceUrls.ts && \
+            bash scripts/install-winner-cron.sh /var/www/QuizardBackend QuizardBackend && \
+            systemctl restart QuizardBackend.service && \
+            sleep 2 && \
+            curl -fsS http://127.0.0.1:5001/health/db && \
+            /usr/local/bin/bun test --timeout 30000 tests/stagingDbFullLifecycle.test.ts
+          "
+
+  deploy-live:
+    name: Deploy to Live Production (cms.quizard.live)
+    if: github.ref == 'refs/heads/main' || (github.event_name == 'workflow_dispatch' && inputs.target_env == 'live')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup SSH Agent
+        uses: webfactory/ssh-agent@v0.9.0
+        with:
+          ssh-private-key: ${{ secrets.SSH_PRIVATE_KEY }}
+
+      - name: Add Known Hosts
+        run: |
+          mkdir -p ~/.ssh
+          ssh-keyscan -H ${{ secrets.SSH_HOST }} >> ~/.ssh/known_hosts
+
+      - name: Deploy to Live Directory (No tests in live deploy)
+        run: |
+          rsync -avz --delete \
+            --exclude="node_modules" \
+            --exclude=".git" \
+            --exclude=".env*" \
+            --exclude="*.log" \
+            --exclude="tests" \
+            --exclude="deploy*.sh" \
+            --exclude="codex-session*.md" \
+            ./ ${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }}:/var/www/QuizardBackendLive/
+
+          ssh ${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }} "
+            cd /var/www/QuizardBackendLive && \
+            /usr/local/bin/bun install && \
+            /usr/local/bin/bun --env-file=.env run scripts/migratePasskey.ts && \
+            /usr/local/bin/bun --env-file=.env run scripts/migrateContentReads.ts && \
+            /usr/local/bin/bun --env-file=.env run scripts/migrateWinnerPrizes.ts && \
+            /usr/local/bin/bun --env-file=.env run scripts/migrateReportEmails.ts && \
+            /usr/local/bin/bun --env-file=.env run scripts/migrateCampaignServiceUrls.ts && \
+            bash scripts/install-analytics-report-cron.sh /var/www/QuizardBackendLive && \
+            bash scripts/install-winner-cron.sh /var/www/QuizardBackendLive QuizardBackendLive && \
+            systemctl restart QuizardBackendLive.service && \
+            sleep 2 && \
+            curl -fsS http://127.0.0.1:5002/health/db
+          "
+
+      - name: Install production content publishing cron
+        run: |
+          ssh ${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }} \
+            'bash /var/www/QuizardBackendLive/scripts/install-live-content-cron.sh'

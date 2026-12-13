@@ -1,0 +1,318 @@
+.quizChallenges {
+  padding: 0px;
+  background: transparent;
+  font-family: var(--font-noto-bengali), sans-serif;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  padding: 0px 16px;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0;
+  font-family: var(--font-li-ador), sans-serif;
+  letter-spacing: 0.2px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.viewAll {
+  color: #171717;
+  font-weight: 700;
+  font-size: 13px;
+  text-decoration: none;
+  background: #f2f2f2;
+  padding: 4px 14px;
+  border-radius: 20px;
+  border: 1px solid #ebebeb;
+  transition: all 0.2s ease;
+  font-family: var(--font-li-ador), sans-serif;
+}
+
+.viewAll:hover {
+  background: linear-gradient(135deg, #7c3aed 0%, #a855f7 55%, #d946ef 100%);
+  color: #ffffff;
+  border-color: #171717;
+}
+
+.verticalList {
+  padding: 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.quizCard {
+  width: 100%;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #ebebeb;
+  padding: 12px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+}
+
+.quizCard:hover {
+  transform: translateY(-3px);
+  border-color: #d4d4d4;
+  box-shadow: 0 8px 16px -4px rgba(0, 0, 0, 0.12);
+}
+
+.bannerImage {
+  width: 100%;
+  aspect-ratio: 272 / 138;
+  object-fit: cover;
+  border-radius: 14px;
+  transition: transform 0.3s ease;
+}
+
+.quizCard:hover .bannerImage {
+  transform: scale(1.015);
+}
+
+.kananBanner {
+  aspect-ratio: 1764 / 892;
+}
+
+.upcomingCard {
+  cursor: default;
+  border-color: #e9d5ff;
+  background: linear-gradient(155deg, #ffffff 55%, #faf5ff 100%);
+}
+
+.upcomingCard:hover {
+  transform: none;
+  border-color: #ebebeb;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+.upcomingCard:hover .bannerImage {
+  transform: none;
+}
+
+.quizInfo {
+  padding: 11px 5px 3px;
+}
+
+.quizInfo h3 {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+  font-weight: 800;
+  color: #0f172a;
+  font-family: var(--font-li-ador), sans-serif;
+  line-height: 1.3;
+  letter-spacing: 0.2px;
+}
+
+.quizMeta {
+  display: flex;
+  gap: 12px;
+  font-size: 13px;
+  color: #64748b;
+  font-weight: 500;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.metaStack {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.metaItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #64748b;
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+.upcomingDate {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #9f1239;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.upcomingDate svg {
+  width: 14px;
+  height: 14px;
+  flex: 0 0 auto;
+}
+
+.countdownPanel {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border: 1px solid rgba(124, 58, 237, 0.16);
+  border-radius: 14px;
+  background: linear-gradient(115deg, #f5f0ff 0%, #fff4fa 100%);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.countdownLabel {
+  color: #6b21a8;
+  font-family: var(--font-noto-bengali), sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.countdownUnits {
+  display: flex;
+  gap: 5px;
+}
+
+.countdownUnit {
+  min-width: 38px;
+  padding: 5px 4px 4px;
+  border: 1px solid rgba(124, 58, 237, 0.12);
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.82);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.1;
+}
+
+.countdownUnit strong {
+  color: #5b21b6;
+  font-family: var(--font-noto-bengali), sans-serif;
+  font-size: 13px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.countdownUnit small {
+  margin-top: 3px;
+  color: #7c6a95;
+  font-family: var(--font-noto-bengali), sans-serif;
+  font-size: 8px;
+  font-weight: 700;
+}
+
+.upcomingBadge {
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #fecdd3;
+  border-radius: 999px;
+  background: #fff1f2;
+  color: #9f1239;
+  padding: 0 18px;
+  font-family: var(--font-noto-bengali), sans-serif;
+  font-size: 13px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.icon {
+  color: #f59e0b;
+  font-size: 14px;
+}
+
+.infoButton {
+  background: #f1f5f9;
+  color: #475569;
+  border: 1px solid #ebebeb;
+  padding: 7px 14px;
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: 20px;
+  font-size: 13px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: all 0.2s ease;
+  font-family: var(--font-noto-bengali), sans-serif;
+  font-weight: 600;
+}
+
+.infoButton:hover {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+.infoIcon {
+  width: 15px;
+  height: 15px;
+  color: #0070f3;
+}
+
+.playButton {
+  background: linear-gradient(135deg, #7c3aed 0%, #a855f7 55%, #d946ef 100%);
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  min-height: 44px;
+  border-radius: 20px;
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  box-shadow: 0 6px 16px -4px rgba(124, 58, 237, 0.45);
+  transition: all 0.2s ease;
+  font-family: var(--font-noto-bengali), sans-serif;
+}
+
+@media (hover: none) {
+  .quizCard:hover,
+  .quizCard:hover .bannerImage,
+  .quizCard:hover .playButton {
+    transform: none;
+  }
+}
+
+@media (max-width: 380px) {
+  .countdownPanel {
+    padding: 8px;
+  }
+
+  .countdownLabel {
+    font-size: 10px;
+  }
+
+  .countdownUnits {
+    gap: 3px;
+  }
+
+  .countdownUnit {
+    min-width: 34px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .quizCard,
+  .bannerImage,
+  .infoButton,
+  .playButton {
+    transition: none;
+  }
+}
+
+.quizCard:hover .playButton {
+  background: linear-gradient(135deg, #6d28d9 0%, #9333ea 55%, #c026d3 100%);
+  box-shadow: 0 8px 18px -4px rgba(124, 58, 237, 0.55);
+  transform: scale(1.02);
+}

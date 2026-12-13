@@ -1,0 +1,52 @@
+.ppm_navbar {
+  height: 62px;
+  width: 100%;
+  padding: 0 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  z-index: 40;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid #ebebeb;
+  box-shadow: 0 6px 24px rgba(15, 23, 42, 0.05);
+}
+
+.toggleBtn {
+  cursor: pointer;
+  height: 22px;
+  width: 22px;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+  opacity: 0.78;
+}
+
+.toggleBtn:hover {
+  transform: scale(1.1);
+  opacity: 1;
+}
+
+.ppm_logo {
+  height: 19px;
+  width: 64px;
+  object-fit: contain;
+  transition: transform 0.2s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .toggleBtn,
+  .ppm_logo {
+    transition: none;
+  }
+}
+
+.ppm_logo:hover {
+  transform: scale(1.03);
+}
+
+.bell {
+  height: 22px;
+  width: 22px;
+  cursor: pointer;
+}

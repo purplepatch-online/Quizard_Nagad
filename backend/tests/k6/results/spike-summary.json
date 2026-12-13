@@ -1,0 +1,212 @@
+{
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+                "Next.js 200 OK": {
+                    "path": "::Next.js 200 OK",
+                    "id": "32f4a86edb10dbfbd5668e39f9f85789",
+                    "passes": 1435,
+                    "fails": 0,
+                    "name": "Next.js 200 OK"
+                },
+                "DB health pool OK": {
+                    "name": "DB health pool OK",
+                    "path": "::DB health pool OK",
+                    "id": "bbb8ac3e99903efd2b9567e9a9f0b201",
+                    "passes": 738,
+                    "fails": 0
+                },
+                "Hono auth profile 200 OK": {
+                    "name": "Hono auth profile 200 OK",
+                    "path": "::Hono auth profile 200 OK",
+                    "id": "3567e99f88b553134b1c0434ba04df34",
+                    "passes": 1102,
+                    "fails": 96
+                },
+                "Hono resolve 200 OK": {
+                    "name": "Hono resolve 200 OK",
+                    "path": "::Hono resolve 200 OK",
+                    "id": "f5f075297b4c7c376c4a540b869ac578",
+                    "passes": 1439,
+                    "fails": 0
+                },
+                "Hono rules 200 OK": {
+                    "name": "Hono rules 200 OK",
+                    "path": "::Hono rules 200 OK",
+                    "id": "2b2acfc8c4ffb868802c24726bc52a0c",
+                    "passes": 1439,
+                    "fails": 0
+                },
+                "Hono summary 200 OK": {
+                    "path": "::Hono summary 200 OK",
+                    "id": "7dece708191a4818c776ab90bfd69ff8",
+                    "passes": 1159,
+                    "fails": 39,
+                    "name": "Hono summary 200 OK"
+                },
+                "Leaderboard 200 OK": {
+                    "name": "Leaderboard 200 OK",
+                    "path": "::Leaderboard 200 OK",
+                    "id": "a92724a0e5be371d3ca112aa70179e4f",
+                    "passes": 738,
+                    "fails": 0
+                }
+            }
+    },
+    "metrics": {
+        "spike_hono_api_duration": {
+            "p(90)": 5994.068383100002,
+            "p(95)": 7879.191405699998,
+            "avg": 2112.1735225241173,
+            "min": 1.65333,
+            "med": 1040.046905,
+            "max": 12039.703022
+        },
+        "http_req_duration{expected_response:true}": {
+            "avg": 1834.1681373674492,
+            "min": 1.611181,
+            "med": 909.1900385,
+            "max": 11381.249191,
+            "p(90)": 5221.407676100001,
+            "p(95)": 6705.299417799995
+        },
+        "vus": {
+            "value": 1,
+            "min": 1,
+            "max": 500
+        },
+        "data_sent": {
+            "count": 2999124,
+            "rate": 41792.39336107818
+        },
+        "http_req_sending": {
+            "avg": 0.0311118145387905,
+            "min": 0.013946,
+            "med": 0.027542,
+            "max": 0.195639,
+            "p(90)": 0.04666860000000002,
+            "p(95)": 0.05712199999999998
+        },
+        "spike_nextjs_duration": {
+            "max": 8810.65934,
+            "p(90)": 4060.0080256000015,
+            "p(95)": 5782.119823899999,
+            "avg": 1592.1655975226465,
+            "min": 18.922788,
+            "med": 892.288205
+        },
+        "checks": {
+            "passes": 8050,
+            "fails": 135,
+            "value": 0.9835064141722664
+        },
+        "spike_db_ping_duration": {
+            "avg": 1489.102145833332,
+            "min": 1.611181,
+            "med": 767.9425504999999,
+            "max": 8611.001289,
+            "p(90)": 4011.0220320000017,
+            "p(95)": 5998.19362155
+        },
+        "http_req_blocked": {
+            "p(95)": 6.7046998,
+            "avg": 1.775273475626159,
+            "min": 0.000141,
+            "med": 0.000271,
+            "max": 1056.70772,
+            "p(90)": 5.904300000000003
+        },
+        "iteration_duration": {
+            "p(90)": 9192.232620300001,
+            "p(95)": 12009.1849101,
+            "avg": 3596.1351483424255,
+            "min": 111.800401,
+            "med": 2140.9781300000004,
+            "max": 20672.463152
+        },
+        "iterations": {
+            "rate": 67.02670915466851,
+            "count": 4810
+        },
+        "vus_max": {
+            "value": 500,
+            "min": 500,
+            "max": 500
+        },
+        "http_req_failed": {
+            "fails": 8050,
+            "passes": 135,
+            "thresholds": {
+                "rate<0.05": false
+            },
+            "value": 0.016493585827733658
+        },
+        "spike_errors": {
+            "fails": 4714,
+            "passes": 96,
+            "thresholds": {
+                "rate<0.05": false
+            },
+            "value": 0.01995841995841996
+        },
+        "http_req_connecting": {
+            "min": 0,
+            "med": 0,
+            "max": 1051.339039,
+            "p(90)": 0.843666,
+            "p(95)": 1.1630867999999994,
+            "avg": 0.6733368744043984
+        },
+        "data_received": {
+            "rate": 2350766.3592238417,
+            "count": 168696723
+        },
+        "http_req_tls_handshaking": {
+            "p(95)": 5.407789199999998,
+            "avg": 1.067297225778864,
+            "min": 0,
+            "med": 0,
+            "max": 843.704336,
+            "p(90)": 4.822418200000001
+        },
+        "http_reqs": {
+            "count": 8185,
+            "rate": 114.05688449708144
+        },
+        "http_req_waiting": {
+            "avg": 1697.2313536153958,
+            "min": 1.567989,
+            "med": 460.88302,
+            "max": 12039.662045,
+            "p(90)": 5326.5368972000015,
+            "p(95)": 7221.2159283999945
+        },
+        "http_req_receiving": {
+            "med": 0.035648,
+            "max": 8766.476405,
+            "p(90)": 536.4054712000018,
+            "p(95)": 1975.695524999996,
+            "avg": 267.5637084839344,
+            "min": 0.010009
+        },
+        "http_req_duration": {
+            "min": 1.611181,
+            "med": 952.821874,
+            "max": 12039.703022,
+            "p(90)": 5594.156179200001,
+            "p(95)": 7374.9652317999935,
+            "avg": 1964.8261739138632,
+            "thresholds": {
+                "p(95)<2500": true,
+                "p(99)<5000": true
+            }
+        },
+        "spike_successful_requests": {
+            "count": 4714,
+            "rate": 65.68896194492876
+        }
+    }
+}

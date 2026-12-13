@@ -1,0 +1,160 @@
+{
+  "campaigns": [
+    {
+      "id": 281,
+      "name": "Quizard Campaign _ CPA Lead _V1_July 26_Samsung Galaxy M56 Offer",
+      "service": 15,
+      "status": "inactive",
+      "payout": 10.0,
+      "payout_bdt": 1200.0,
+      "url": "",
+      "vendor_id": 52,
+      "vendor_name": "CPAlead Quizard 5546987",
+      "click_id_name": "click_id",
+      "campaign_type": "cpa",
+      "conversion_count": 2,
+      "created_at": "2026-07-23 13:08:57",
+      "updated_at": "2026-09-27 13:40:39"
+    },
+    {
+      "id": 282,
+      "name": "Quizard Campaign _Meta _V1_July 26_Samsung Galaxy M56 Offer",
+      "service": 15,
+      "status": "active",
+      "payout": 0.1,
+      "payout_bdt": 12.0,
+      "url": "",
+      "vendor_id": 49,
+      "vendor_name": "Starcom",
+      "click_id_name": "click_id",
+      "campaign_type": "cpa",
+      "conversion_count": 0,
+      "created_at": "2026-07-26 18:15:27",
+      "updated_at": "2026-07-26 18:15:27"
+    },
+    {
+      "id": 288,
+      "name": "Quiz Tournament Campaign _CPA LEAD_V1_July 26_Samsung Galaxy M56 Offer",
+      "service": 15,
+      "status": "active",
+      "payout": 0.3,
+      "payout_bdt": 36.0,
+      "url": "",
+      "vendor_id": 54,
+      "vendor_name": "CPALead - Campaign 5547029 dedicated",
+      "click_id_name": "click_id",
+      "campaign_type": "cpc",
+      "conversion_count": 1,
+      "created_at": "2026-09-30 10:57:08",
+      "updated_at": "2026-10-05 04:00:20"
+    },
+    {
+      "id": 289,
+      "name": "Quiz Tournament Campaign _Reddit_V1_July 26_Samsung Galaxy M56 Offer",
+      "service": 15,
+      "status": "active",
+      "payout": 0.005,
+      "payout_bdt": 0.6,
+      "url": "",
+      "vendor_id": 55,
+      "vendor_name": "Reddit",
+      "click_id_name": "click_id",
+      "campaign_type": "cpc",
+      "conversion_count": 0,
+      "created_at": "2026-10-01 16:34:25",
+      "updated_at": "2026-10-01 16:34:25"
+    },
+    {
+      "id": 291,
+      "name": "Quiz Tournament Campaign _Admaven_V1_July 26_Samsung Galaxy M56 Offer",
+      "service": 15,
+      "status": "active",
+      "payout": 0.3,
+      "payout_bdt": 36.0,
+      "url": "https://quizard.live/campaign/tournament?qcid=291",
+      "vendor_id": 28,
+      "vendor_name": "Admaven",
+      "click_id_name": "click_id",
+      "campaign_type": "cpc",
+      "conversion_count": 0,
+      "created_at": "2026-10-07 16:55:00",
+      "updated_at": "2026-10-07 17:01:12"
+    },
+    {
+      "id": 294,
+      "name": "Quizard Test",
+      "service": 15,
+      "status": "active",
+      "payout": 0.3,
+      "payout_bdt": 36.0,
+      "url": "https://www.quizard.live/campaign",
+      "vendor_id": 7,
+      "vendor_name": "DFG",
+      "click_id_name": "click_id",
+      "campaign_type": "cpc",
+      "conversion_count": 0,
+      "created_at": "2026-10-07 17:48:16",
+      "updated_at": "2026-10-07 17:48:16"
+    },
+    {
+      "id": 295,
+      "name": "Quiz Tournament Campaign _Meta Campaign_V1_July 26_Samsung Galaxy M56 Offer",
+      "service": 15,
+      "status": "active",
+      "payout": 0.3,
+      "payout_bdt": 36.0,
+      "url": "https://quizard.live/tournament/BCS",
+      "vendor_id": 7,
+      "vendor_name": "DFG",
+      "click_id_name": "click_id",
+      "campaign_type": "cpc",
+      "conversion_count": 0,
+      "created_at": "2026-10-07 18:09:27",
+      "updated_at": "2026-10-07 18:10:38"
+    }
+  ],
+  "vendors": [
+    {
+      "id": 7,
+      "name": "DFG",
+      "click_id_name": "click_id",
+      "description": "hello",
+      "company_id": null
+    },
+    {
+      "id": 28,
+      "name": "Admaven",
+      "click_id_name": "click_id",
+      "description": "CPC",
+      "company_id": null
+    },
+    {
+      "id": 49,
+      "name": "Starcom",
+      "click_id_name": "click_id",
+      "description": "CPA",
+      "company_id": null
+    },
+    {
+      "id": 52,
+      "name": "CPAlead Quizard 5546987",
+      "click_id_name": "click_id",
+      "description": "New CPAlead postback for Quizard campaign 281",
+      "company_id": null
+    },
+    {
+      "id": 54,
+      "name": "CPALead - Campaign 5547029 dedicated",
+      "click_id_name": "click_id",
+      "description": "Dedicated CPAlead configuration for Quizard campaign 288",
+      "company_id": null
+    },
+    {
+      "id": 55,
+      "name": "Reddit",
+      "click_id_name": "click_id",
+      "description": "CPC",
+      "company_id": null
+    }
+  ]
+}

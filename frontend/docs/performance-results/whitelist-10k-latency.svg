@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:Arial,sans-serif;fill:#233044}.title{font-size:22px;font-weight:bold}.label{font-size:14px}.small{font-size:12px}</style>
+<text x="40" y="35" class="title">Authenticated /api/me latency · 10,000 VU burst</text>
+<line x1="105" y1="355.0" x2="865" y2="355.0" stroke="#e4e9f0"/>
+<text x="93" y="359.0" class="small" text-anchor="end">0 ms</text>
+<line x1="105" y1="297.0" x2="865" y2="297.0" stroke="#e4e9f0"/>
+<text x="93" y="301.0" class="small" text-anchor="end">900 ms</text>
+<line x1="105" y1="239.0" x2="865" y2="239.0" stroke="#e4e9f0"/>
+<text x="93" y="243.0" class="small" text-anchor="end">1800 ms</text>
+<line x1="105" y1="181.0" x2="865" y2="181.0" stroke="#e4e9f0"/>
+<text x="93" y="185.0" class="small" text-anchor="end">2700 ms</text>
+<line x1="105" y1="123.0" x2="865" y2="123.0" stroke="#e4e9f0"/>
+<text x="93" y="127.0" class="small" text-anchor="end">3600 ms</text>
+<line x1="105" y1="65.0" x2="865" y2="65.0" stroke="#e4e9f0"/>
+<text x="93" y="69.0" class="small" text-anchor="end">4500 ms</text>
+<line x1="140.0" y1="355" x2="140.0" y2="335.1" stroke="#635bdb" stroke-width="18" stroke-linecap="round"/>
+<circle cx="140.0" cy="335.1" r="7" fill="#4338ca"/>
+<text x="140.0" y="382" class="label" text-anchor="middle">p50</text>
+<text x="140.0" y="321.1" class="small" text-anchor="middle">309 ms</text>
+<line x1="312.5" y1="355" x2="312.5" y2="232.6" stroke="#635bdb" stroke-width="18" stroke-linecap="round"/>
+<circle cx="312.5" cy="232.6" r="7" fill="#4338ca"/>
+<text x="312.5" y="382" class="label" text-anchor="middle">p90</text>
+<text x="312.5" y="218.6" class="small" text-anchor="middle">1900 ms</text>
+<line x1="485.0" y1="355" x2="485.0" y2="204.9" stroke="#635bdb" stroke-width="18" stroke-linecap="round"/>
+<circle cx="485.0" cy="204.9" r="7" fill="#4338ca"/>
+<text x="485.0" y="382" class="label" text-anchor="middle">p95</text>
+<text x="485.0" y="190.9" class="small" text-anchor="middle">2329 ms</text>
+<line x1="657.5" y1="355" x2="657.5" y2="121.0" stroke="#635bdb" stroke-width="18" stroke-linecap="round"/>
+<circle cx="657.5" cy="121.0" r="7" fill="#4338ca"/>
+<text x="657.5" y="382" class="label" text-anchor="middle">p99</text>
+<text x="657.5" y="107.0" class="small" text-anchor="middle">3631 ms</text>
+<line x1="830.0" y1="355" x2="830.0" y2="76.3" stroke="#635bdb" stroke-width="18" stroke-linecap="round"/>
+<circle cx="830.0" cy="76.3" r="7" fill="#4338ca"/>
+<text x="830.0" y="382" class="label" text-anchor="middle">max</text>
+<text x="830.0" y="62.3" class="small" text-anchor="middle">4325 ms</text>
+<text x="105" y="410" class="small">HTTP 200: 1,791 · HTTP 500: 8,209</text>
+</svg>

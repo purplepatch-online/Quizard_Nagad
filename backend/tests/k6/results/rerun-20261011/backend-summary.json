@@ -1,0 +1,338 @@
+{
+    "metrics": {
+        "http_req_connecting": {
+            "avg": 6.526532913123852,
+            "min": 0,
+            "med": 0,
+            "max": 2082.961833,
+            "p(90)": 0,
+            "p(95)": 1.169988
+        },
+        "api_campaign_resolve_duration": {
+            "p(95)": 223.51874125,
+            "avg": 47.301804920209484,
+            "min": 1.774909,
+            "med": 4.0808065,
+            "max": 3132.392017,
+            "p(90)": 210.1493785
+        },
+        "iteration_duration": {
+            "p(90)": 13711.418261599998,
+            "p(95)": 15619.397260899997,
+            "avg": 7988.338326324092,
+            "min": 1252.350034,
+            "med": 7895.445003,
+            "max": 23973.535209
+        },
+        "http_reqs": {
+            "rate": 149.89827932649564,
+            "count": 11361
+        },
+        "http_req_failed": {
+            "passes": 6,
+            "fails": 11355,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0.0005281225244256667
+        },
+        "checks": {
+            "passes": 21087,
+            "fails": 12,
+            "value": 0.9994312526660031
+        },
+        "http_req_receiving": {
+            "p(90)": 2720.417189,
+            "p(95)": 6362.878017,
+            "avg": 779.8613249022961,
+            "min": 0.010019,
+            "med": 0.043062,
+            "max": 21518.769914
+        },
+        "api_story_detail_duration": {
+            "min": 4.014627,
+            "med": 127.398819,
+            "max": 8944.273892,
+            "p(90)": 1573.7379056,
+            "p(95)": 2306.184749599999,
+            "avg": 525.8191309581027
+        },
+        "group_duration": {
+            "min": 1.504439,
+            "med": 9.483878,
+            "max": 21540.386821,
+            "p(90)": 2928.588861,
+            "p(95)": 6491.129245,
+            "avg": 862.0475577354167
+        },
+        "data_sent": {
+            "count": 6823122,
+            "rate": 90025.01957880094
+        },
+        "http_req_duration": {
+            "p(95)": 6485.191348,
+            "avg": 848.7592708280943,
+            "min": 1.426452,
+            "med": 7.40772,
+            "max": 21533.529239,
+            "p(90)": 2888.308319,
+            "thresholds": {
+                "p(95)<1000": true,
+                "p(99)<2000": true
+            }
+        },
+        "http_req_sending": {
+            "p(90)": 0.050445,
+            "p(95)": 0.062538,
+            "avg": 0.160069689111874,
+            "min": 0.016231,
+            "med": 0.030126,
+            "max": 1038.318673
+        },
+        "iterations": {
+            "count": 1623,
+            "rate": 21.414039903785092
+        },
+        "api_content_feed_duration": {
+            "min": 16.642709,
+            "med": 4760.047724,
+            "max": 21533.529239,
+            "p(90)": 10194.3130124,
+            "p(95)": 12101.633043099997,
+            "avg": 5112.980536529886
+        },
+        "http_req_blocked": {
+            "avg": 12.089791897808306,
+            "min": 0.00013,
+            "med": 0.000271,
+            "max": 3182.858061,
+            "p(90)": 0.000441,
+            "p(95)": 7.038053
+        },
+        "api_db_ping_duration": {
+            "p(95)": 211.4862343,
+            "avg": 26.21047020640787,
+            "min": 1.426452,
+            "med": 2.629693,
+            "max": 1743.166109,
+            "p(90)": 15.460749199999977
+        },
+        "api_rules_duration": {
+            "min": 2.822567,
+            "med": 8.55198,
+            "max": 3145.938543,
+            "p(90)": 445.148578,
+            "p(95)": 672.0150416,
+            "avg": 129.3092253813925
+        },
+        "vus": {
+            "value": 5,
+            "min": 5,
+            "max": 300
+        },
+        "api_errors": {
+            "passes": 6,
+            "fails": 11355,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0.0005281225244256667
+        },
+        "http_req_duration{expected_response:true}": {
+            "med": 7.399004,
+            "max": 20634.297423,
+            "p(90)": 2872.9055176000043,
+            "p(95)": 6456.3914011999905,
+            "avg": 843.2996545333314,
+            "min": 1.426452
+        },
+        "http_req_tls_handshaking": {
+            "p(90)": 0,
+            "p(95)": 5.587836,
+            "avg": 5.451602302702232,
+            "min": 0,
+            "med": 0,
+            "max": 3181.056711
+        },
+        "vus_max": {
+            "min": 300,
+            "max": 300,
+            "value": 300
+        },
+        "http_req_waiting": {
+            "min": 1.378641,
+            "med": 5.816067,
+            "max": 3728.540706,
+            "p(90)": 223.052676,
+            "p(95)": 293.18163,
+            "avg": 68.73787623668689
+        },
+        "api_leaderboard_duration": {
+            "avg": 52.39192288046822,
+            "min": 1.527042,
+            "med": 4.006792,
+            "max": 3435.168636,
+            "p(90)": 215.603499,
+            "p(95)": 236.3850186
+        },
+        "data_received": {
+            "count": 992743694,
+            "rate": 13098369.1174042
+        }
+    },
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {
+            "Health & DB Ping": {
+                "groups": {},
+                "checks": {
+                        "db ping status is 200": {
+                            "path": "::Health & DB Ping::db ping status is 200",
+                            "id": "e787591aa847e5171d70797380d08bbd",
+                            "passes": 1623,
+                            "fails": 0,
+                            "name": "db ping status is 200"
+                        },
+                        "db ping returns ok": {
+                            "path": "::Health & DB Ping::db ping returns ok",
+                            "id": "e58fee98b1b49afe25cce5fdc7785d6f",
+                            "passes": 1623,
+                            "fails": 0,
+                            "name": "db ping returns ok"
+                        }
+                    },
+                "name": "Health & DB Ping",
+                "path": "::Health & DB Ping",
+                "id": "1e2c487c0aafb9aa3f7df63d5cd9d15f"
+            },
+            "Rules Catalog": {
+                "name": "Rules Catalog",
+                "path": "::Rules Catalog",
+                "id": "e09b7ac85a2fcf899b53759310062dd4",
+                "groups": {},
+                "checks": {
+                        "rules status is 200": {
+                            "id": "d4e817df3333f0bdd4967f1847bc8c86",
+                            "passes": 1623,
+                            "fails": 0,
+                            "name": "rules status is 200",
+                            "path": "::Rules Catalog::rules status is 200"
+                        },
+                        "rules returns array": {
+                            "name": "rules returns array",
+                            "path": "::Rules Catalog::rules returns array",
+                            "id": "552fee50b6d4cd2a06f2676cf33eb5eb",
+                            "passes": 1623,
+                            "fails": 0
+                        }
+                    }
+            },
+            "Content Feed": {
+                "name": "Content Feed",
+                "path": "::Content Feed",
+                "id": "01a1366d2a71e38e51b97d18cbd4ba26",
+                "groups": {},
+                "checks": {
+                        "content feed status is 200": {
+                            "id": "0baa5575ac3c6f4ff1f4a9f7e6ee07e8",
+                            "passes": 1618,
+                            "fails": 5,
+                            "name": "content feed status is 200",
+                            "path": "::Content Feed::content feed status is 200"
+                        },
+                        "content feed has items": {
+                            "name": "content feed has items",
+                            "path": "::Content Feed::content feed has items",
+                            "id": "9adf5965860c2300f95d5f883dd73956",
+                            "passes": 1618,
+                            "fails": 5
+                        }
+                    }
+            },
+            "Story Detail with Quizzes": {
+                "name": "Story Detail with Quizzes",
+                "path": "::Story Detail with Quizzes",
+                "id": "ac813f9ae5dcf90684ee6957c2deb6ff",
+                "groups": {},
+                "checks": {
+                        "story detail status is 200": {
+                            "name": "story detail status is 200",
+                            "path": "::Story Detail with Quizzes::story detail status is 200",
+                            "id": "997ed291396bc9430745417899eb0755",
+                            "passes": 1622,
+                            "fails": 1
+                        },
+                        "story detail has title": {
+                            "passes": 1622,
+                            "fails": 1,
+                            "name": "story detail has title",
+                            "path": "::Story Detail with Quizzes::story detail has title",
+                            "id": "6633d7321f3575c53b906e63df2df5b4"
+                        }
+                    }
+            },
+            "Campaign Resolver (QCID 289)": {
+                "path": "::Campaign Resolver (QCID 289)",
+                "id": "1753750b7168d9f90d56d3ee7e8dad2d",
+                "groups": {},
+                "checks": {
+                        "campaign resolve status is 200": {
+                            "path": "::Campaign Resolver (QCID 289)::campaign resolve status is 200",
+                            "id": "5c2bc45aa4a6270ce3256868c76aa411",
+                            "passes": 1623,
+                            "fails": 0,
+                            "name": "campaign resolve status is 200"
+                        },
+                        "campaign resolve has id": {
+                            "name": "campaign resolve has id",
+                            "path": "::Campaign Resolver (QCID 289)::campaign resolve has id",
+                            "id": "f4830a1a01f42f59e829e8f6f759f47b",
+                            "passes": 1623,
+                            "fails": 0
+                        }
+                    },
+                "name": "Campaign Resolver (QCID 289)"
+            },
+            "Canonical Campaign Resolver (QCID 282)": {
+                "name": "Canonical Campaign Resolver (QCID 282)",
+                "path": "::Canonical Campaign Resolver (QCID 282)",
+                "id": "4299e27816188efd72548470e08e4ef9",
+                "groups": {},
+                "checks": {
+                        "canonical resolve status is 200": {
+                            "passes": 1623,
+                            "fails": 0,
+                            "name": "canonical resolve status is 200",
+                            "path": "::Canonical Campaign Resolver (QCID 282)::canonical resolve status is 200",
+                            "id": "ff8a426338dc7014713ebab4261c8b61"
+                        },
+                        "canonical resolve has id": {
+                            "name": "canonical resolve has id",
+                            "path": "::Canonical Campaign Resolver (QCID 282)::canonical resolve has id",
+                            "id": "b1c92d25a82617fac4c8f611a168c2e8",
+                            "passes": 1623,
+                            "fails": 0
+                        }
+                    }
+            },
+            "Leaderboard Query": {
+                "name": "Leaderboard Query",
+                "path": "::Leaderboard Query",
+                "id": "322f37ddd1d7b330438c448e9b21c8b4",
+                "groups": {},
+                "checks": {
+                        "leaderboard status is 200": {
+                            "fails": 0,
+                            "name": "leaderboard status is 200",
+                            "path": "::Leaderboard Query::leaderboard status is 200",
+                            "id": "6339948feb5b4ab1e55658ed116e46e9",
+                            "passes": 1623
+                        }
+                    }
+            }
+        },
+        "checks": {}
+    }
+}

@@ -1,0 +1,50 @@
+{
+  "total_referral_amount": 40,
+  "referrals": [
+    {
+      "playerName": "Iman Khan",
+      "avatarImg": "https://ms.quizard.live/bkash-quiz-banner/avatar/1.png",
+      "avatarId": 3,
+      "referralStatus": "accepted",
+      "date_and_time": "2023-11-15 09:45:23",
+      "referral_amount": 10,
+      "msisdn": "01829617788"
+    },
+    {
+      "playerName": "Robi Mia",
+      "avatarImg": "https://ms.quizard.live/bkash-quiz-banner/avatar/1.png",
+      "avatarId": 1,
+      "referralStatus": "pending",
+      "date_and_time": "2023-12-03 14:22:31",
+      "referral_amount": 10,
+      "msisdn": "01712345678"
+    },
+    {
+      "playerName": "Asif Akbar",
+      "avatarImg": "https://ms.quizard.live/bkash-quiz-banner/avatar/1.png",
+      "avatarId": 4,
+      "referralStatus": "accepted",
+      "date_and_time": "2024-01-07 11:35:42",
+      "referral_amount": 10,
+      "msisdn": "01912345678"
+    },
+    {
+      "playerName": "Robi Mia",
+      "avatarImg": "https://ms.quizard.live/bkash-quiz-banner/avatar/1.png",
+      "avatarId": 2,
+      "referralStatus": "accepted",
+      "date_and_time": "2024-01-18 16:50:15",
+      "referral_amount": 10,
+      "msisdn": "01612345678"
+    },
+    {
+      "playerName": "Iman Khan",
+      "avatarImg": "https://ms.quizard.live/bkash-quiz-banner/avatar/1.png",
+      "avatarId": 6,
+      "referralStatus": "accepted",
+      "date_and_time": "2024-02-01 13:15:37",
+      "referral_amount": 10,
+      "msisdn": "01512345678"
+    }
+  ]
+}

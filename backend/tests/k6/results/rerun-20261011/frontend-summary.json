@@ -1,0 +1,285 @@
+{
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {
+            "Home Page": {
+                "id": "8a888daeec82c8cb596fdd3cfc2f9321",
+                "groups": {},
+                "checks": {
+                        "home status is 200": {
+                            "passes": 690,
+                            "fails": 0,
+                            "name": "home status is 200",
+                            "path": "::Home Page::home status is 200",
+                            "id": "fd93f9211075689b39f928da77be050d"
+                        },
+                        "home body has HTML": {
+                            "id": "242ff3349132c799a910e8cedaed341b",
+                            "passes": 690,
+                            "fails": 0,
+                            "name": "home body has HTML",
+                            "path": "::Home Page::home body has HTML"
+                        }
+                    },
+                "name": "Home Page",
+                "path": "::Home Page"
+            },
+            "Campaign 289 Landing": {
+                "path": "::Campaign 289 Landing",
+                "id": "2b47c67a8cc1e97e4a0cfec9dbf7e39f",
+                "groups": {},
+                "checks": {
+                        "campaign3 status is 200": {
+                            "id": "1b750b11e81f533061d8aae51d634b3f",
+                            "passes": 690,
+                            "fails": 0,
+                            "name": "campaign3 status is 200",
+                            "path": "::Campaign 289 Landing::campaign3 status is 200"
+                        },
+                        "campaign3 body has content": {
+                            "name": "campaign3 body has content",
+                            "path": "::Campaign 289 Landing::campaign3 body has content",
+                            "id": "0dfda0e08c3c95744572fe693f9392e7",
+                            "passes": 690,
+                            "fails": 0
+                        }
+                    },
+                "name": "Campaign 289 Landing"
+            },
+            "Canonical Campaign 282": {
+                "name": "Canonical Campaign 282",
+                "path": "::Canonical Campaign 282",
+                "id": "d6bb4f360ba590de767abe0bc2f88302",
+                "groups": {},
+                "checks": {
+                        "canonical campaign status is 200": {
+                            "name": "canonical campaign status is 200",
+                            "path": "::Canonical Campaign 282::canonical campaign status is 200",
+                            "id": "4f90bcfb179b86b5149fd97c7862d123",
+                            "passes": 690,
+                            "fails": 0
+                        },
+                        "canonical campaign has content": {
+                            "passes": 690,
+                            "fails": 0,
+                            "name": "canonical campaign has content",
+                            "path": "::Canonical Campaign 282::canonical campaign has content",
+                            "id": "39bb7ea7d9bdcb1414797a96c9c364f9"
+                        }
+                    }
+            },
+            "Story Detail Page": {
+                "name": "Story Detail Page",
+                "path": "::Story Detail Page",
+                "id": "fa21c9b6eca0b0fa6dfb1471986e894a",
+                "groups": {},
+                "checks": {
+                        "story status is 200": {
+                            "path": "::Story Detail Page::story status is 200",
+                            "id": "220fc99f5d869418d0ef96946aeba4d9",
+                            "passes": 690,
+                            "fails": 0,
+                            "name": "story status is 200"
+                        },
+                        "story body contains quiz or text": {
+                            "id": "78306a5e3767bee377432520878380e6",
+                            "passes": 690,
+                            "fails": 0,
+                            "name": "story body contains quiz or text",
+                            "path": "::Story Detail Page::story body contains quiz or text"
+                        }
+                    }
+            },
+            "XML Sitemap Discovery": {
+                "groups": {},
+                "checks": {
+                        "sitemap status is 200": {
+                            "passes": 690,
+                            "fails": 0,
+                            "name": "sitemap status is 200",
+                            "path": "::XML Sitemap Discovery::sitemap status is 200",
+                            "id": "9382e4322f81d10e780138c9e4b9aafe"
+                        },
+                        "sitemap contains urlset": {
+                            "passes": 690,
+                            "fails": 0,
+                            "name": "sitemap contains urlset",
+                            "path": "::XML Sitemap Discovery::sitemap contains urlset",
+                            "id": "3d832ffded353d88aea3925128d79fa0"
+                        }
+                    },
+                "name": "XML Sitemap Discovery",
+                "path": "::XML Sitemap Discovery",
+                "id": "48e4c13959a41ce8dc5552c459fe3013"
+            }
+        },
+        "checks": {}
+    },
+    "metrics": {
+        "iterations": {
+            "count": 690,
+            "rate": 9.502112489336142
+        },
+        "page_story_duration": {
+            "avg": 594.469125468116,
+            "min": 28.181186,
+            "med": 419.00410450000004,
+            "max": 6684.598849,
+            "p(90)": 1051.7810985000003,
+            "p(95)": 1956.4771664499974
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 3450,
+            "thresholds": {
+                "rate<0.02": false
+            },
+            "value": 0
+        },
+        "page_home_duration": {
+            "min": 22.264259,
+            "med": 480.8031065,
+            "max": 7762.355403,
+            "p(90)": 2928.0865361,
+            "p(95)": 4271.393016599999,
+            "avg": 1012.5131386884068
+        },
+        "vus_max": {
+            "value": 100,
+            "min": 100,
+            "max": 100
+        },
+        "data_received": {
+            "rate": 10271527.209189286,
+            "count": 745871382
+        },
+        "http_reqs": {
+            "count": 3450,
+            "rate": 47.51056244668071
+        },
+        "vus": {
+            "value": 3,
+            "min": 2,
+            "max": 100
+        },
+        "http_req_sending": {
+            "p(90)": 0.04411709999999999,
+            "p(95)": 0.054979049999999995,
+            "avg": 0.032617497391304366,
+            "min": 0.018265,
+            "med": 0.029331000000000003,
+            "max": 0.204065
+        },
+        "data_sent": {
+            "count": 6803232,
+            "rate": 93688.51558703087
+        },
+        "http_req_connecting": {
+            "max": 4074.606784,
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 2.725154089275362,
+            "min": 0,
+            "med": 0
+        },
+        "page_sitemap_duration": {
+            "med": 90.3572605,
+            "max": 897.03545,
+            "p(90)": 644.8753334,
+            "p(95)": 694.059944,
+            "avg": 225.21062526376784,
+            "min": 3.033635
+        },
+        "iteration_duration": {
+            "p(90)": 9277.144896500002,
+            "p(95)": 10660.729858649998,
+            "avg": 5966.493152743482,
+            "min": 2159.652511,
+            "med": 5557.7758215,
+            "max": 14773.649032
+        },
+        "http_req_duration": {
+            "med": 319.038931,
+            "max": 7762.355403,
+            "p(90)": 871.5383367,
+            "p(95)": 1843.8345719499994,
+            "avg": 509.2775740976806,
+            "min": 3.033635,
+            "thresholds": {
+                "p(95)<1500": true,
+                "p(99)<3000": true
+            }
+        },
+        "frontend_errors": {
+            "passes": 0,
+            "fails": 3450,
+            "thresholds": {
+                "rate<0.02": false
+            },
+            "value": 0
+        },
+        "http_req_blocked": {
+            "avg": 3.354368059710137,
+            "min": 0.00015,
+            "med": 0.00027,
+            "max": 4080.087057,
+            "p(90)": 0.000331,
+            "p(95)": 0.000391
+        },
+        "group_duration": {
+            "p(95)": 1868.1376134999998,
+            "avg": 513.3269327713056,
+            "min": 3.114478,
+            "med": 320.232718,
+            "max": 7764.522674,
+            "p(90)": 874.2272964999996
+        },
+        "http_req_waiting": {
+            "avg": 235.4755090434787,
+            "min": 2.961038,
+            "med": 109.018991,
+            "max": 1629.2947,
+            "p(90)": 664.9406166,
+            "p(95)": 719.5112456999998
+        },
+        "checks": {
+            "passes": 6900,
+            "fails": 0,
+            "value": 1
+        },
+        "http_req_receiving": {
+            "avg": 273.76944755681114,
+            "min": 0.025839,
+            "med": 35.2306455,
+            "max": 7668.697733,
+            "p(90)": 634.2343152,
+            "p(95)": 1721.8302424499998
+        },
+        "page_campaign_duration": {
+            "med": 289.6801565,
+            "max": 3658.955117,
+            "p(90)": 764.4933112,
+            "p(95)": 842.9087599,
+            "avg": 357.09749053405824,
+            "min": 17.787751
+        },
+        "http_req_duration{expected_response:true}": {
+            "med": 319.038931,
+            "max": 7762.355403,
+            "p(90)": 871.5383367,
+            "p(95)": 1843.8345719499994,
+            "avg": 509.2775740976806,
+            "min": 3.033635
+        },
+        "http_req_tls_handshaking": {
+            "max": 635.14725,
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0.6236608220289855,
+            "min": 0,
+            "med": 0
+        }
+    }
+}

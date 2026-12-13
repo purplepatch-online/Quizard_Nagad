@@ -1,0 +1,68 @@
+.landingPage{
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Bottom placement layout */
+.landingPageOuter {
+  height: 100dvh;
+  overflow: hidden;
+  background: #e5ccf0;
+}
+
+.landingWrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.landingImgResponsive {
+  width: 100%;
+  height: 100%;
+  /* object-fit: cover; */
+  object-fit: fill;
+  object-position: top center;
+  display: block;
+}
+
+.loginOverlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 0 12px 8%;
+  /* padding: 0 12px 14px; */
+}
+
+.landingImg{
+  width: 100%;
+  left: 50%;
+  top: 50%;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  /* height: 100%; */
+  max-height: 900px;
+}
+
+.tcButton {
+  padding: 10px 15px;
+  color: #f5f5f5;
+  background-color: #6c4e9d;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  z-index: 1;
+  width: fit-content;
+  cursor: pointer;
+  left: 50%;
+  top: 78%;
+  position: absolute;
+  transform: translate(-50%, -50%);
+}
+
+.tcButton:hover {
+  background-color: #f0f0f0;
+  color: #6c4e9d;
+}

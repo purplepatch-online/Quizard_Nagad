@@ -1,0 +1,128 @@
+name: Frontend CI/CD
+
+on:
+  push:
+    branches:
+      - main       # Production Deploy
+      - tamaldfg   # Staging Deploy
+  workflow_dispatch:
+    inputs:
+      target_env:
+        description: 'Target Environment'
+        required: true
+        default: 'live'
+        type: choice
+        options:
+          - live
+          - staging
+
+jobs:
+  build-and-deploy:
+    name: Build & Deploy Frontend
+    runs-on: ubuntu-latest
+    # Avoid overlapping npm installs/restarts against the same VPS app directory.
+    concurrency:
+      group: frontend-deploy-${{ github.event.inputs.target_env || (github.ref == 'refs/heads/main' && 'live' || 'staging') }}
+      cancel-in-progress: false
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: 'npm'
+
+      - name: Install Dependencies
+        run: npm ci
+
+      - name: Determine Environment Variables
+        id: env
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            TARGET="${{ inputs.target_env }}"
+          elif [ "${{ github.ref }}" = "refs/heads/main" ]; then
+            TARGET="live"
+          elif [ "${{ github.ref }}" = "refs/heads/tamaldfg" ]; then
+            TARGET="staging"
+          else
+            TARGET="none"
+          fi
+
+          if [ "$TARGET" = "live" ]; then
+            echo "dest=/var/www/QuizardFrontendLive/" >> $GITHUB_OUTPUT
+            echo "service=QuizardFrontendLive.service" >> $GITHUB_OUTPUT
+            echo "port=3004" >> $GITHUB_OUTPUT
+            echo "api_url=https://cms.quizard.live" >> $GITHUB_OUTPUT
+            echo "site_url=https://quizard.live" >> $GITHUB_OUTPUT
+          elif [ "$TARGET" = "staging" ]; then
+            echo "dest=/var/www/QuizardFrontend/" >> $GITHUB_OUTPUT
+            echo "service=QuizardFrontend.service" >> $GITHUB_OUTPUT
+            echo "port=3000" >> $GITHUB_OUTPUT
+            echo "api_url=https://dotnet.quizard.live" >> $GITHUB_OUTPUT
+            echo "site_url=https://bin.quizard.live" >> $GITHUB_OUTPUT
+          fi
+          echo "target=$TARGET" >> $GITHUB_OUTPUT
+
+      - name: Build Next.js Production Bundle
+        if: steps.env.outputs.target == 'live' || steps.env.outputs.target == 'staging'
+        env:
+          NEXT_PUBLIC_BASE_URL: ${{ steps.env.outputs.api_url }}
+          NEXT_PUBLIC_SITE_URL: ${{ steps.env.outputs.site_url }}
+          WEB_BASE_URL: ${{ steps.env.outputs.site_url }}
+        run: npm run build
+
+      - name: Setup SSH Agent
+        uses: webfactory/ssh-agent@v0.9.0
+        with:
+          ssh-private-key: ${{ secrets.SSH_PRIVATE_KEY }}
+
+      - name: Add Known Hosts
+        run: |
+          mkdir -p ~/.ssh
+          ssh-keyscan -H ${{ secrets.SSH_HOST }} >> ~/.ssh/known_hosts
+
+      - name: Sync Build to VPS
+        if: steps.env.outputs.target == 'live' || steps.env.outputs.target == 'staging'
+        run: |
+          # Next build files can already exist on the VPS while the current service uses them.
+          # Transfer full file data instead of delta blocks, then apply changes only after
+          # the transfer succeeds; this avoids rsync receiver basis-file protocol failures.
+          rsync -avz --whole-file --delete-delay --delay-updates \
+            --exclude="node_modules" \
+            --exclude=".git" \
+            --exclude=".env*" \
+            --exclude=".next/cache" \
+            --exclude=".next/dev" \
+            --exclude="deploy*.sh" \
+            --exclude="tests" \
+            ./ ${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }}:${{ steps.env.outputs.dest }}
+
+      - name: Restart Service and Health Check
+        if: steps.env.outputs.target == 'live' || steps.env.outputs.target == 'staging'
+        run: |
+          ssh ${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }} <<'REMOTE'
+          set -eu
+          cd '${{ steps.env.outputs.dest }}'
+          SERVICE='${{ steps.env.outputs.service }}'
+          PORT='${{ steps.env.outputs.port }}'
+
+          # npm ci replaces node_modules; stop the app so it cannot be loading
+          # files while npm removes/recreates Next.js directories.
+          restart_on_exit() {
+            status=$?
+            if [ "$status" -ne 0 ]; then
+              systemctl start "$SERVICE" || true
+            fi
+            exit "$status"
+          }
+          trap restart_on_exit EXIT
+
+          systemctl stop "$SERVICE"
+          npm ci --omit=dev --prefer-offline --no-audit
+          systemctl start "$SERVICE"
+          trap - EXIT
+          sleep 3
+          curl -fsS "http://127.0.0.1:${PORT}/" > /dev/null
+          REMOTE

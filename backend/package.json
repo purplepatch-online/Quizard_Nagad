@@ -1,0 +1,31 @@
+{
+  "name": "Quizard-Backend-Node",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "dev": "bun run --hot src/index.ts",
+    "test": "bun test --env-file=.env.test",
+    "test:sandbox:init": "bun --env-file=.env.test run scripts/initTestDb.ts",
+    "sync:stage-db": "bash scripts/sync-live-to-stage-db.sh"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1146.0",
+    "@aws-sdk/lib-storage": "^3.1146.0",
+    "@google/genai": "^2.27.0",
+    "exceljs": "^4.4.0",
+    "hono": "^4.13.8",
+    "mysql2": "^3.24.5",
+    "nodemailer": "^10.0.16",
+    "pdfjs-dist": "4.10.38",
+    "pdfkit": "^0.20.2",
+    "postgres": "^3.4.9",
+    "redis": "^6.2.1",
+    "svg-to-pdfkit": "^0.1.8",
+    "tesseract.js": "6.0.1"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/nodemailer": "^8.0.2",
+    "@types/pdfkit": "^0.17.6"
+  }
+}

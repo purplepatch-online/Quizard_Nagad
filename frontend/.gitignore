@@ -1,0 +1,69 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# production
+/build
+
+# misc
+.env
+.DS_Store
+.env.local
+.env.development.local
+.env.development
+.env.production
+.env.test.local
+.env.production
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+# src/components/BannerPart2/JsCss
+# src/components/ExtraComponents
+.next/
+/dist/
+.vinext/
+.wrangler/
+.open-next/
+
+.vercel
+.env*
+deploy.sh
+scripts/
+secrets.json
+
+# Test & Stress Reports
+reports/
+report/
+tests/
+!tests/
+tests/*
+!tests/leaderboard-auth.test.mjs
+!tests/performance/
+tests/performance/*
+!tests/performance/*.js
+!tests/performance/*.py
+tests/performance/__pycache__/
+.superdesign
+
+!tests/user-analytics.test.mjs
+
+!tests/avatar-image.test.mjs
+!tests/question-image.test.mjs
+!tests/admin-question-query.test.mjs
+!tests/analytics-query.test.mjs
+!tests/analytics-response.test.mjs
+!tests/ads-tracking.test.mjs
+!tests/bkash-offer.test.mjs
+!tests/meta-ad-landing.test.mjs
+!tests/meta-purchase-tracking.test.mjs
+!tests/quiz-feedback.test.mjs
+!tests/starcom-attribution.test.mjs
+!tests/auth-otp-flow.test.mjs
+codex-session*.md

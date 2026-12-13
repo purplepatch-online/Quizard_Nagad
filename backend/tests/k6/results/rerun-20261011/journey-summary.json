@@ -1,0 +1,320 @@
+{
+  "metrics": {
+    "http_req_duration{expected_response:true}": {
+      "min": 1.935754,
+      "med": 88.548332,
+      "max": 552.926074,
+      "p(90)": 136.1978562,
+      "p(95)": 456.40535245,
+      "avg": 99.46091672307685
+    },
+    "vus": {
+      "value": 20,
+      "min": 2,
+      "max": 20
+    },
+    "http_req_sending": {
+      "avg": 0.12282707307692309,
+      "min": 0.020449,
+      "med": 0.0908065,
+      "max": 3.045367,
+      "p(90)": 0.1703203,
+      "p(95)": 0.21148379999999958
+    },
+    "http_req_waiting": {
+      "max": 552.684128,
+      "p(90)": 136.03290939999997,
+      "p(95)": 456.2450623,
+      "avg": 98.40471231538461,
+      "min": 1.809696,
+      "med": 88.371974
+    },
+    "vus_max": {
+      "value": 20,
+      "min": 20,
+      "max": 20
+    },
+    "journey_completed_quizzes": {
+      "count": 20,
+      "rate": 0.10019174126404118
+    },
+    "checks": {
+      "passes": 260,
+      "fails": 0,
+      "value": 1
+    },
+    "http_reqs": {
+      "count": 260,
+      "rate": 1.3024926364325353
+    },
+    "data_received": {
+      "count": 2622128,
+      "rate": 13135.778506859888
+    },
+    "iterations": {
+      "count": 20,
+      "rate": 42781.357532278074
+    },
+    "http_req_duration": {
+      "p(95)": 456.40535245,
+      "avg": 99.46091672307685,
+      "min": 1.935754,
+      "med": 88.548332,
+      "max": 552.926074,
+      "p(90)": 136.1978562,
+      "thresholds": {
+        "p(95)<1500": false,
+        "p(99)<3000": false
+      }
+    },
+    "data_sent": {
+      "count": 115792,
+      "rate": 580.0701052222928
+    },
+    "journey_option_click_duration": {
+      "p(90)": 106.532983,
+      "p(95)": 108.51133504999999,
+      "avg": 95.24312518333332,
+      "min": 77.52377,
+      "med": 92.5445135,
+      "max": 146.675921,
+      "thresholds": {
+        "p(95)<300": false
+      }
+    },
+    "journey_session_start_duration": {
+      "med": 90.9258335,
+      "max": 123.337414,
+      "p(90)": 104.36603680000002,
+      "p(95)": 112.5621568,
+      "avg": 92.49977585000002,
+      "min": 78.403109
+    },
+    "iteration_duration": {
+      "med": 0.001412,
+      "max": 7518.637355,
+      "p(90)": 0.002385,
+      "p(95)": 0.003086,
+      "avg": 0.015594302935908244,
+      "min": 0.000561
+    },
+    "journey_errors": {
+      "passes": 0,
+      "fails": 140,
+      "thresholds": {
+        "rate<0.05": false
+      },
+      "value": 0
+    },
+    "http_req_failed": {
+      "passes": 0,
+      "fails": 260,
+      "value": 0
+    },
+    "group_duration": {
+      "min": 38.976841,
+      "med": 100.449633,
+      "max": 3650.165148,
+      "p(90)": 2529.295041299999,
+      "p(95)": 3054.8417691999985,
+      "avg": 499.9739275937498
+    },
+    "http_req_blocked": {
+      "med": 0.000481,
+      "max": 17.712289,
+      "p(90)": 7.4371002,
+      "p(95)": 8.550606299999998,
+      "avg": 1.2925954576923075,
+      "min": 0.00018
+    },
+    "http_req_tls_handshaking": {
+      "min": 0,
+      "med": 0,
+      "max": 15.940314,
+      "p(90)": 6.1200034,
+      "p(95)": 6.992138349999997,
+      "avg": 1.068888707692308
+    },
+    "journey_full_completion_duration": {
+      "p(95)": 5982.95,
+      "avg": 5303.9,
+      "min": 4263,
+      "med": 5344,
+      "max": 6001,
+      "p(90)": 5793
+    },
+    "journey_submit_result_duration": {
+      "p(90)": 501.82557640000005,
+      "p(95)": 517.3118641,
+      "avg": 470.21232530000015,
+      "min": 405.936292,
+      "med": 472.77407400000004,
+      "max": 552.926074
+    },
+    "http_req_connecting": {
+      "p(90)": 1.1859579999999998,
+      "p(95)": 1.3976754999999987,
+      "avg": 0.2004147115384615,
+      "min": 0,
+      "med": 0,
+      "max": 1.921036
+    },
+    "http_req_receiving": {
+      "med": 0.06806799999999999,
+      "max": 17.192177,
+      "p(90)": 0.2090812,
+      "p(95)": 9.22165674999999,
+      "avg": 0.9333773346153842,
+      "min": 0.018315
+    }
+  },
+  "root_group": {
+    "id": "d41d8cd98f00b204e9800998ecf8427e",
+    "groups": {
+      "1. Campaign Landing & Discovery": {
+        "checks": {
+          "frontend landing loaded": {
+            "passes": 20,
+            "fails": 0,
+            "name": "frontend landing loaded",
+            "path": "::1. Campaign Landing & Discovery::frontend landing loaded",
+            "id": "f73ff9c87afad6a183ec7cabf21e70a0"
+          },
+          "campaign resolved": {
+            "path": "::1. Campaign Landing & Discovery::campaign resolved",
+            "id": "83ef1d54a7374bb6b5155383e636d74d",
+            "passes": 20,
+            "fails": 0,
+            "name": "campaign resolved"
+          }
+        },
+        "name": "1. Campaign Landing & Discovery",
+        "path": "::1. Campaign Landing & Discovery",
+        "id": "ca0374e3b8dd710dae4082ae35c18076",
+        "groups": {}
+      },
+      "2. Profile & Event Catalog": {
+        "name": "2. Profile & Event Catalog",
+        "path": "::2. Profile & Event Catalog",
+        "id": "1d6f6965de9c8ff2d81beb7229dcff58",
+        "groups": {},
+        "checks": {
+          "profile loaded": {
+            "fails": 0,
+            "name": "profile loaded",
+            "path": "::2. Profile & Event Catalog::profile loaded",
+            "id": "5038154d5a98a097b44b6210693a2714",
+            "passes": 20
+          },
+          "rules loaded": {
+            "id": "d595ac3b3bf54cf14966969e6eaed724",
+            "passes": 20,
+            "fails": 0,
+            "name": "rules loaded",
+            "path": "::2. Profile & Event Catalog::rules loaded"
+          }
+        }
+      },
+      "3. Question Loading": {
+        "path": "::3. Question Loading",
+        "id": "fe73f80036b2ea3b6082eb8aa5a03abc",
+        "groups": {},
+        "checks": {
+          "questions retrieved": {
+            "fails": 0,
+            "name": "questions retrieved",
+            "path": "::3. Question Loading::questions retrieved",
+            "id": "71c0b0f24a5b9bad7d44bf4288096a64",
+            "passes": 20
+          }
+        },
+        "name": "3. Question Loading"
+      },
+      "4. Quiz Session Start (Redis)": {
+        "groups": {},
+        "checks": {
+          "session started": {
+            "name": "session started",
+            "path": "::4. Quiz Session Start (Redis)::session started",
+            "id": "82ce95be5ce5111906a3a080af3aa082",
+            "passes": 20,
+            "fails": 0
+          }
+        },
+        "name": "4. Quiz Session Start (Redis)",
+        "path": "::4. Quiz Session Start (Redis)",
+        "id": "65096893df023048ca79d9eddfff1cb5"
+      },
+      "5. Option Clicks (Real-time Redis Scoring)": {
+        "name": "5. Option Clicks (Real-time Redis Scoring)",
+        "path": "::5. Option Clicks (Real-time Redis Scoring)",
+        "id": "6dd9044b889f52d7e4e8d0afdf8803d4",
+        "groups": {},
+        "checks": {
+          "click recorded": {
+            "path": "::5. Option Clicks (Real-time Redis Scoring)::click recorded",
+            "id": "3a00494636d0555bcf95ed3c19018cd0",
+            "passes": 60,
+            "fails": 0,
+            "name": "click recorded"
+          }
+        }
+      },
+      "6. Session State Verification": {
+        "groups": {},
+        "checks": {
+          "state active": {
+            "passes": 20,
+            "fails": 0,
+            "name": "state active",
+            "path": "::6. Session State Verification::state active",
+            "id": "0b80edf150f357291591beb82afa6c1f"
+          }
+        },
+        "name": "6. Session State Verification",
+        "path": "::6. Session State Verification",
+        "id": "086c1d1d6df6d795b9882b31c663eb90"
+      },
+      "7. Result Submission & XP Finalization": {
+        "name": "7. Result Submission & XP Finalization",
+        "path": "::7. Result Submission & XP Finalization",
+        "id": "91bfad8635ac98fddf9aceae849be1cc",
+        "groups": {},
+        "checks": {
+          "result finalized or limit recognized": {
+            "path": "::7. Result Submission & XP Finalization::result finalized or limit recognized",
+            "id": "969b074aaad4249382cf978a6fbe4756",
+            "passes": 20,
+            "fails": 0,
+            "name": "result finalized or limit recognized"
+          }
+        }
+      },
+      "8. Summary & Leaderboard Check": {
+        "name": "8. Summary & Leaderboard Check",
+        "path": "::8. Summary & Leaderboard Check",
+        "id": "4c30b961906777e07771e5ebc52aac22",
+        "groups": {},
+        "checks": {
+          "summary loaded": {
+            "name": "summary loaded",
+            "path": "::8. Summary & Leaderboard Check::summary loaded",
+            "id": "c372491234c0a1de76bf6536fe59c7a2",
+            "passes": 20,
+            "fails": 0
+          },
+          "leaderboard loaded": {
+            "id": "8e10526d5f318c25cfce427ef4d959ba",
+            "passes": 20,
+            "fails": 0,
+            "name": "leaderboard loaded",
+            "path": "::8. Summary & Leaderboard Check::leaderboard loaded"
+          }
+        }
+      }
+    },
+    "checks": {},
+    "name": "",
+    "path": ""
+  }
+}

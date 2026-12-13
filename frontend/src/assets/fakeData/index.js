@@ -1,0 +1,1 @@
+export {fakeRules} from './fakeRules';

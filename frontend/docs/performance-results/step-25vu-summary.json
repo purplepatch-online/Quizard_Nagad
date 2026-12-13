@@ -1,0 +1,233 @@
+{
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+                "frontend_home returns HTTP 200": {
+                    "path": "::frontend_home returns HTTP 200",
+                    "id": "6990b2ae21e4e888296538ef3a656f9b",
+                    "passes": 455,
+                    "fails": 0,
+                    "name": "frontend_home returns HTTP 200"
+                },
+                "frontend_home responds with a body": {
+                    "path": "::frontend_home responds with a body",
+                    "id": "a23424027d1f0067f660ac20d4b92f51",
+                    "passes": 455,
+                    "fails": 0,
+                    "name": "frontend_home responds with a body"
+                },
+                "frontend_terms returns HTTP 200": {
+                    "id": "be6522b52f1e02269eb0ac1c4951ada3",
+                    "passes": 455,
+                    "fails": 0,
+                    "name": "frontend_terms returns HTTP 200",
+                    "path": "::frontend_terms returns HTTP 200"
+                },
+                "frontend_terms responds with a body": {
+                    "name": "frontend_terms responds with a body",
+                    "path": "::frontend_terms responds with a body",
+                    "id": "2d63efd71e40bc78beddfbd79af7cdbf",
+                    "passes": 455,
+                    "fails": 0
+                },
+                "hono_health returns HTTP 200": {
+                    "id": "2b6c3d735c76873fbbe376c2e5173ca5",
+                    "passes": 455,
+                    "fails": 0,
+                    "name": "hono_health returns HTTP 200",
+                    "path": "::hono_health returns HTTP 200"
+                },
+                "hono_health responds with a body": {
+                    "passes": 455,
+                    "fails": 0,
+                    "name": "hono_health responds with a body",
+                    "path": "::hono_health responds with a body",
+                    "id": "0011d12c86a621167969e8c8763a7132"
+                },
+                "leaderboard_daily returns HTTP 200": {
+                    "path": "::leaderboard_daily returns HTTP 200",
+                    "id": "f0d5d1a11f7738050e75be178de2129f",
+                    "passes": 455,
+                    "fails": 0,
+                    "name": "leaderboard_daily returns HTTP 200"
+                },
+                "leaderboard_daily responds with a body": {
+                    "id": "06d6222eb527bc74deb098b6a2d9b9d9",
+                    "passes": 455,
+                    "fails": 0,
+                    "name": "leaderboard_daily responds with a body",
+                    "path": "::leaderboard_daily responds with a body"
+                },
+                "daily leaderboard returns JSON": {
+                    "name": "daily leaderboard returns JSON",
+                    "path": "::daily leaderboard returns JSON",
+                    "id": "a92230c2edf5a1720f478ce1449ad4c0",
+                    "passes": 455,
+                    "fails": 0
+                },
+                "leaderboard_weekly returns HTTP 200": {
+                    "fails": 0,
+                    "name": "leaderboard_weekly returns HTTP 200",
+                    "path": "::leaderboard_weekly returns HTTP 200",
+                    "id": "357a4e6086de02bc287ba830d1bfb0f1",
+                    "passes": 455
+                },
+                "leaderboard_weekly responds with a body": {
+                    "name": "leaderboard_weekly responds with a body",
+                    "path": "::leaderboard_weekly responds with a body",
+                    "id": "c8115720d1f36e11429d3db3f9e73e5e",
+                    "passes": 455,
+                    "fails": 0
+                },
+                "weekly leaderboard returns JSON": {
+                    "id": "d009822efe6d4fc8c017c88ff4123dce",
+                    "passes": 455,
+                    "fails": 0,
+                    "name": "weekly leaderboard returns JSON",
+                    "path": "::weekly leaderboard returns JSON"
+                }
+            }
+    },
+    "metrics": {
+        "http_req_duration": {
+            "max": 4139.855722,
+            "p(90)": 1493.045739800001,
+            "p(95)": 2018.5291286999995,
+            "avg": 477.6745409200011,
+            "min": 1.153266,
+            "med": 56.89894,
+            "thresholds": {
+                "p(95)<2000": true
+            }
+        },
+        "http_req_tls_handshaking": {
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0.42713480879120874,
+            "min": 0,
+            "med": 0,
+            "max": 231.316992
+        },
+        "vus_max": {
+            "value": 25,
+            "min": 25,
+            "max": 25
+        },
+        "http_req_duration{expected_response:true}": {
+            "med": 56.89894,
+            "max": 4139.855722,
+            "p(90)": 1493.045739800001,
+            "p(95)": 2018.5291286999995,
+            "avg": 477.6745409200011,
+            "min": 1.153266
+        },
+        "frontend_duration": {
+            "max": 3880.101587,
+            "p(90)": 976.8369874000002,
+            "p(95)": 1278.0412315999997,
+            "avg": 318.52413965384557,
+            "min": 20.954001,
+            "med": 104.073295
+        },
+        "scenario_requests": {
+            "count": 2275,
+            "rate": 35.810625276482405
+        },
+        "http_req_receiving": {
+            "med": 0.02642,
+            "max": 3856.993732,
+            "p(90)": 298.2784008000003,
+            "p(95)": 790.8366721999998,
+            "avg": 104.3282861784616,
+            "min": 0.010439
+        },
+        "http_reqs": {
+            "count": 2275,
+            "rate": 35.810625276482405
+        },
+        "http_req_sending": {
+            "min": 0.014618,
+            "med": 0.023104,
+            "max": 0.239192,
+            "p(90)": 0.03536600000000003,
+            "p(95)": 0.045332699999999976,
+            "avg": 0.026453232527472535
+        },
+        "iterations": {
+            "count": 455,
+            "rate": 7.162125055296482
+        },
+        "data_sent": {
+            "count": 2743147,
+            "rate": 43179.69639354149
+        },
+        "iteration_duration": {
+            "avg": 3393.8775948373627,
+            "min": 2126.292894,
+            "med": 3181.681606,
+            "max": 7545.092875,
+            "p(90)": 4867.0000106,
+            "p(95)": 5484.3774793
+        },
+        "checks": {
+            "passes": 5460,
+            "fails": 0,
+            "thresholds": {
+                "rate>0.99": false
+            },
+            "value": 1
+        },
+        "api_duration": {
+            "med": 5.040391,
+            "max": 4139.855722,
+            "p(90)": 1855.601173000001,
+            "p(95)": 2246.352652,
+            "avg": 583.7748084307702,
+            "min": 1.153266
+        },
+        "vus": {
+            "value": 3,
+            "min": 3,
+            "max": 25
+        },
+        "http_req_waiting": {
+            "min": 1.108592,
+            "med": 26.478455,
+            "max": 4139.802251,
+            "p(90)": 1407.585665400001,
+            "p(95)": 1989.6328646999998,
+            "avg": 373.3198015090112
+        },
+        "http_req_blocked": {
+            "avg": 0.49784281098901556,
+            "min": 0.00015,
+            "med": 0.000261,
+            "max": 247.032979,
+            "p(90)": 0.00033,
+            "p(95)": 0.000361
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 2275,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0
+        },
+        "http_req_connecting": {
+            "min": 0,
+            "med": 0,
+            "max": 21.06497,
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0.06013263560439559
+        },
+        "data_received": {
+            "count": 334434351,
+            "rate": 5264309.109118501
+        }
+    }
+}

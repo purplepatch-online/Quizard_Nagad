@@ -1,0 +1,320 @@
+{
+    "root_group": {
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {
+            "1. Campaign Landing & Discovery": {
+                "name": "1. Campaign Landing & Discovery",
+                "path": "::1. Campaign Landing & Discovery",
+                "id": "ca0374e3b8dd710dae4082ae35c18076",
+                "groups": {},
+                "checks": {
+                        "frontend landing loaded": {
+                            "name": "frontend landing loaded",
+                            "path": "::1. Campaign Landing & Discovery::frontend landing loaded",
+                            "id": "f73ff9c87afad6a183ec7cabf21e70a0",
+                            "passes": 368,
+                            "fails": 0
+                        },
+                        "campaign resolved": {
+                            "path": "::1. Campaign Landing & Discovery::campaign resolved",
+                            "id": "83ef1d54a7374bb6b5155383e636d74d",
+                            "passes": 368,
+                            "fails": 0,
+                            "name": "campaign resolved"
+                        }
+                    }
+            },
+            "2. Profile & Event Catalog": {
+                "checks": {
+                    "profile loaded": {
+                        "name": "profile loaded",
+                        "path": "::2. Profile & Event Catalog::profile loaded",
+                        "id": "5038154d5a98a097b44b6210693a2714",
+                        "passes": 368,
+                        "fails": 0
+                    },
+                    "rules loaded": {
+                        "name": "rules loaded",
+                        "path": "::2. Profile & Event Catalog::rules loaded",
+                        "id": "d595ac3b3bf54cf14966969e6eaed724",
+                        "passes": 368,
+                        "fails": 0
+                    }
+                },
+                "name": "2. Profile & Event Catalog",
+                "path": "::2. Profile & Event Catalog",
+                "id": "1d6f6965de9c8ff2d81beb7229dcff58",
+                "groups": {}
+            },
+            "3. Question Loading": {
+                "name": "3. Question Loading",
+                "path": "::3. Question Loading",
+                "id": "fe73f80036b2ea3b6082eb8aa5a03abc",
+                "groups": {},
+                "checks": {
+                        "questions retrieved": {
+                            "id": "71c0b0f24a5b9bad7d44bf4288096a64",
+                            "passes": 368,
+                            "fails": 0,
+                            "name": "questions retrieved",
+                            "path": "::3. Question Loading::questions retrieved"
+                        }
+                    }
+            },
+            "4. Quiz Session Start (Redis)": {
+                "checks": {
+                    "session started": {
+                        "name": "session started",
+                        "path": "::4. Quiz Session Start (Redis)::session started",
+                        "id": "82ce95be5ce5111906a3a080af3aa082",
+                        "passes": 368,
+                        "fails": 0
+                    }
+                },
+                "name": "4. Quiz Session Start (Redis)",
+                "path": "::4. Quiz Session Start (Redis)",
+                "id": "65096893df023048ca79d9eddfff1cb5",
+                "groups": {}
+            },
+            "5. Option Clicks (Real-time Redis Scoring)": {
+                "path": "::5. Option Clicks (Real-time Redis Scoring)",
+                "id": "6dd9044b889f52d7e4e8d0afdf8803d4",
+                "groups": {},
+                "checks": {
+                        "click recorded": {
+                            "name": "click recorded",
+                            "path": "::5. Option Clicks (Real-time Redis Scoring)::click recorded",
+                            "id": "3a00494636d0555bcf95ed3c19018cd0",
+                            "passes": 1104,
+                            "fails": 0
+                        }
+                    },
+                "name": "5. Option Clicks (Real-time Redis Scoring)"
+            },
+            "6. Session State Verification": {
+                "checks": {
+                    "state active": {
+                        "name": "state active",
+                        "path": "::6. Session State Verification::state active",
+                        "id": "0b80edf150f357291591beb82afa6c1f",
+                        "passes": 368,
+                        "fails": 0
+                    }
+                },
+                "name": "6. Session State Verification",
+                "path": "::6. Session State Verification",
+                "id": "086c1d1d6df6d795b9882b31c663eb90",
+                "groups": {}
+            },
+            "7. Result Submission & XP Finalization": {
+                "name": "7. Result Submission & XP Finalization",
+                "path": "::7. Result Submission & XP Finalization",
+                "id": "91bfad8635ac98fddf9aceae849be1cc",
+                "groups": {},
+                "checks": {
+                        "result finalized or limit recognized": {
+                            "path": "::7. Result Submission & XP Finalization::result finalized or limit recognized",
+                            "id": "969b074aaad4249382cf978a6fbe4756",
+                            "passes": 368,
+                            "fails": 0,
+                            "name": "result finalized or limit recognized"
+                        }
+                    }
+            },
+            "8. Summary & Leaderboard Check": {
+                "name": "8. Summary & Leaderboard Check",
+                "path": "::8. Summary & Leaderboard Check",
+                "id": "4c30b961906777e07771e5ebc52aac22",
+                "groups": {},
+                "checks": {
+                        "summary loaded": {
+                            "name": "summary loaded",
+                            "path": "::8. Summary & Leaderboard Check::summary loaded",
+                            "id": "c372491234c0a1de76bf6536fe59c7a2",
+                            "passes": 368,
+                            "fails": 0
+                        },
+                        "leaderboard loaded": {
+                            "name": "leaderboard loaded",
+                            "path": "::8. Summary & Leaderboard Check::leaderboard loaded",
+                            "id": "8e10526d5f318c25cfce427ef4d959ba",
+                            "passes": 368,
+                            "fails": 0
+                        }
+                    }
+            }
+        },
+        "checks": {},
+        "name": "",
+        "path": ""
+    },
+    "metrics": {
+        "journey_session_start_duration": {
+            "avg": 765.821714122283,
+            "min": 80.615013,
+            "med": 452.247264,
+            "max": 4297.804437,
+            "p(90)": 1747.7929722000003,
+            "p(95)": 2475.9456879
+        },
+        "http_req_tls_handshaking": {
+            "avg": 0.24375742474916393,
+            "min": 0,
+            "med": 0,
+            "max": 34.782336,
+            "p(90)": 0,
+            "p(95)": 0
+        },
+        "http_req_receiving": {
+            "max": 3618.794544,
+            "p(90)": 0.06717129999999999,
+            "p(95)": 21.94440184999984,
+            "avg": 17.59664454117893,
+            "min": 0.012494,
+            "med": 0.026715000000000003
+        },
+        "journey_option_click_duration": {
+            "avg": 589.543484021739,
+            "min": 80.966746,
+            "med": 329.673609,
+            "max": 6364.926088,
+            "p(90)": 1375.3346655000003,
+            "p(95)": 1795.671224699998,
+            "thresholds": {
+                "p(95)<300": true
+            }
+        },
+        "http_req_duration": {
+            "avg": 674.920299847616,
+            "min": 1.770701,
+            "med": 274.7596345,
+            "max": 8146.499129,
+            "p(90)": 1760.4038767999996,
+            "p(95)": 2777.0454164999883,
+            "thresholds": {
+                "p(99)<3000": true,
+                "p(95)<1500": true
+            }
+        },
+        "journey_errors": {
+            "passes": 0,
+            "fails": 2576,
+            "thresholds": {
+                "rate<0.05": false
+            },
+            "value": 0
+        },
+        "http_req_blocked": {
+            "avg": 0.3144302481187342,
+            "min": 0.000171,
+            "med": 0.000261,
+            "max": 66.747885,
+            "p(90)": 0.000331,
+            "p(95)": 0.000451
+        },
+        "http_req_connecting": {
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0.06704523265050168,
+            "min": 0,
+            "med": 0,
+            "max": 31.881942
+        },
+        "journey_full_completion_duration": {
+            "p(90)": 20157.7,
+            "p(95)": 21691.1,
+            "avg": 12685.489130434782,
+            "min": 4750,
+            "med": 12435,
+            "max": 26956
+        },
+        "iterations": {
+            "count": 368,
+            "rate": 3.7004220914070953
+        },
+        "journey_submit_result_duration": {
+            "max": 8146.499129,
+            "p(90)": 5066.888240300001,
+            "p(95)": 5727.405019749998,
+            "avg": 2260.8580261684783,
+            "min": 404.157858,
+            "med": 1611.4619125
+        },
+        "http_req_duration{expected_response:true}": {
+            "max": 8146.499129,
+            "p(90)": 1760.4038767999996,
+            "p(95)": 2777.0454164999883,
+            "avg": 674.920299847616,
+            "min": 1.770701,
+            "med": 274.7596345
+        },
+        "data_sent": {
+            "count": 1100295,
+            "rate": 11064.010665936874
+        },
+        "group_duration": {
+            "min": 21.702884,
+            "med": 687.444784,
+            "max": 9908.388438,
+            "p(90)": 3872.379136900001,
+            "p(95)": 5068.045221349998,
+            "avg": 1417.3271219755434
+        },
+        "vus_max": {
+            "value": 100,
+            "min": 100,
+            "max": 100
+        },
+        "http_req_waiting": {
+            "avg": 657.2854847084017,
+            "min": 1.71208,
+            "med": 244.657085,
+            "max": 8146.443284,
+            "p(90)": 1735.8326739,
+            "p(95)": 2749.537715499993
+        },
+        "http_req_failed": {
+            "fails": 4784,
+            "passes": 0,
+            "value": 0
+        },
+        "http_reqs": {
+            "count": 4784,
+            "rate": 48.10548718829224
+        },
+        "vus": {
+            "value": 3,
+            "min": 2,
+            "max": 100
+        },
+        "data_received": {
+            "count": 46086783,
+            "rate": 463425.4074322961
+        },
+        "iteration_duration": {
+            "avg": 13945.919204059768,
+            "min": 5523.314772,
+            "med": 13476.750605,
+            "max": 27696.97134,
+            "p(90)": 21295.191018700003,
+            "p(95)": 22933.767791649996
+        },
+        "http_req_sending": {
+            "avg": 0.03817059803511708,
+            "min": 0.018274,
+            "med": 0.034305,
+            "max": 0.775845,
+            "p(90)": 0.0563537,
+            "p(95)": 0.06402649999999999
+        },
+        "journey_completed_quizzes": {
+            "count": 368,
+            "rate": 3.7004220914070953
+        },
+        "checks": {
+            "passes": 4784,
+            "fails": 0,
+            "value": 1
+        }
+    }
+}

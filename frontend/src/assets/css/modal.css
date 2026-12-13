@@ -1,0 +1,73 @@
+/* Gamified Quizard Modal Base Theme */
+/* Popups open immediately; keep form spinners and button feedback independent. */
+[role="dialog"],
+[role="alertdialog"],
+[role="tooltip"],
+[data-popup-overlay],
+.modal-dialog,
+.modal-backdrop {
+  animation: none !important;
+  transition: none !important;
+}
+
+[role="dialog"] .animate-in,
+[role="dialog"] .animate-clay-float,
+[role="dialog"] .animate-clay-float-reverse,
+[role="dialog"] .clay-shimmer-sweep::after {
+  animation: none !important;
+}
+
+.btn-close {
+  color: #ffffff;
+  filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+.modal-header {
+  background: transparent;
+  color: #ffffff;
+  border-top-right-radius: 20px;
+  border-top-left-radius: 20px;
+  text-align: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 1rem 1.25rem;
+}
+
+.modalContent {
+  border-radius: 24px;
+  width: 92%;
+  margin: 0 auto;
+  background: linear-gradient(180deg, #241052 0%, #17073b 60%, #0d0224 100%);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8), 0 0 30px rgba(124, 58, 237, 0.25);
+  overflow: hidden;
+  color: #ffffff;
+}
+
+.modal-title {
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+  width: 100%;
+  color: #ffffff;
+}
+
+.modal-dialog {
+  max-width: 425px;
+  margin: 1.75rem auto;
+}
+
+.modal-body {
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #ffffff;
+  background: transparent;
+  padding: 1.25rem;
+}
+
+.modalButtonIcon {
+  border: 1px solid #7c3aed;
+  font-size: 18px;
+  color: #a78bfa;
+}

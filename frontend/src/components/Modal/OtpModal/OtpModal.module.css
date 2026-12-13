@@ -1,0 +1,116 @@
+.otpCode {
+  width: 80%;
+  font-size: 16px;
+  height: 30px;
+  border-radius: 5px;
+  border: none;
+}
+
+.otpCode:focus {
+  border: none;
+  outline: none;
+}
+
+
+.inputSpan {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 100%;
+  padding: 10px 16px;
+}
+
+.numberSubmit {
+  width: 100%;
+  border-radius: 28px;
+  background: #FB005D;
+  color: white;
+  margin: 8px auto 0px auto;
+  padding: 7px 10px;
+}
+
+.errorOutline {
+  outline: 2px solid red;
+}
+
+.inputFieldOtp {
+  -webkit-user-select: text;
+}
+
+.otpModalDialog {
+  padding: 16px;
+}
+
+.otpModalContent {
+  padding: 44px 20px;
+  border-radius: 16px;
+}
+
+.otpIcon {
+  width: 54px;
+}
+
+.xImg {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 20;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  padding: 6px;
+}
+
+.xImg:hover {
+  background: #e2e8f0;
+  transform: scale(1.1) rotate(90deg);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.otpModalBody {
+  padding: 0px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  color: #232323;
+}
+
+.infoContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+}
+
+.infoText {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.inputContainer {
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+  width: 100%;
+}
+
+.inputFieldOtp {
+  font-size: 16px;
+  height: 100%;
+  border: none;
+  width: 100% !important;
+}
+
+.inputFieldOtp:focus {
+  border: none;
+  outline: none;
+}

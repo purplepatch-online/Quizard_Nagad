@@ -1,0 +1,56 @@
+.dialog { width: min(92vw, 410px); padding: 0; gap: 0; border-radius: 32px; border: 1px solid #fff; background: #faf8ff; box-shadow: 0 28px 80px #180b3c40, inset 0 2px 3px #fff, inset 0 -4px 8px #d7cced66; color: #241052; }
+.close { position: absolute; right: 16px; top: 16px; z-index: 2; width: 40px; height: 40px; display: grid; place-items: center; border-radius: 50%; background: #ffffffb3; border: 1px solid #fff; color: #665b7e; cursor: pointer; }
+.close:focus-visible { outline: 3px solid #7c3aed; outline-offset: 2px; }
+.header { padding: 32px 26px 22px; text-align: center; background: radial-gradient(ellipse at 50% 0%, #e4d8ff, transparent 80%); }
+.emblem { margin: 0 auto 20px; display: grid; place-items: center; width: 70px; height: 70px; border-radius: 25px; color: white; background: linear-gradient(145deg, #a78bfa, #6d28d9); border: 1px solid #ffffff70; box-shadow: 0 10px 20px #6d28d933, inset 0 3px 4px #ffffff80, inset 0 -5px 7px #4c1d9566; }
+.eyebrow { display: block; color: #6d28d9; font-size: 11px; font-weight: 700; margin-bottom: 10px; }
+.title { color: #241052; font-family: var(--font-li-ador), sans-serif; font-size: 27px; font-weight: 850; line-height: 1.35; letter-spacing: -.4px; }
+.description { font-size: 13px; line-height: 1.8; color: #6a607c; margin-top: 10px; }
+.form { display: flex; flex-direction: column; gap: 10px; padding: 0 26px 26px; }
+.label { color: #34244e; font-size: 13px; font-weight: 700; }
+.phoneField { display: flex; align-items: center; gap: 10px; padding: 0 14px; border-radius: 17px; border: 1px solid #e6dff1; background: #f0ecf7; color: #87769f; box-shadow: inset 0 2px 4px #4c1d950b, 0 1px 0 white; }
+.phoneField:focus-within { outline: 2px solid #8b5cf6; outline-offset: 2px; }
+.input { color: #241052; background: transparent; border: 0; padding: 0; border-radius: 0; font-size: 17px; height: 54px; min-width: 0; box-shadow: none; user-select: text; }
+.input:focus-visible { outline: none; box-shadow: none; }
+.input::placeholder { color: #91869f; font-size: 15px; }
+.valid { color: #15803d; flex-shrink: 0; }
+.help { font-size: 11px; color: #7b708b; margin: 0; }
+.referral { border: 1px dashed #d5c5ee; border-radius: 16px; padding: 12px; margin-top: 4px; background: #f4effc; }
+.referral summary { display: flex; align-items: center; gap: 8px; cursor: pointer; color: #68429b; font-weight: 700; font-size: 12px; list-style: none; min-height: 24px; }
+.referral p { color: #746184; font-size: 11px; line-height: 1.75; margin-top: 10px; }
+.codeInput { margin-top: 12px; height: 42px; background: white; color: #241052; border: 1px solid #dfd4ee; font-size: 13px; user-select: text; }
+.codeInput::placeholder { color: #8c7e9b; }
+.submit { width: 100%; min-height: 50px; border-radius: 17px; font-size: 14px; gap: 9px; }
+.error { color: #be123c; font-size: 12px; line-height: 1.6; }
+.error:empty { display: none; }
+.terms { font-size: 10px; color: #83768e; line-height: 1.8; text-align: center; margin-top: 6px; }
+.terms a { color: #68429b; text-decoration: underline; text-underline-offset: 3px; }
+.campaignTerms { color: #6d28d9; background: transparent; font-size: 11px; text-decoration: underline; }
+.benefits { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 10px; }
+.benefits span { display: flex; flex-direction: column; text-align: center; font-size: 11px; color: #746184; gap: 6px; padding: 16px 8px; background: #eee7fa; border: 1px solid #fff; border-radius: 18px; }
+.benefits strong { font-size: 22px; color: #6d28d9; }
+.phoneTag { display: inline-flex; align-items: center; justify-content: center; gap: 8px; margin-top: 6px; padding: 4px 12px; background: #f3ecfb; border: 1px solid #e2d3f5; border-radius: 999px; font-size: 12px; font-weight: 700; color: #5b21b6; }
+.changeNumberBtn { background: transparent; border: none; padding: 0; color: #7c3aed; font-size: 11px; text-decoration: underline; cursor: pointer; display: inline-flex; align-items: center; gap: 3px; }
+.changeNumberBtn:hover { color: #5b21b6; }
+.otpField { display: flex; flex-direction: column; gap: 8px; }
+.otpInput { height: 56px; border-radius: 18px; border: 1.5px solid #d5c5ee; background: white; color: #241052; font-size: 26px; font-weight: 800; text-align: center; letter-spacing: 12px; box-shadow: inset 0 2px 4px #4c1d950a, 0 1px 0 white; }
+.otpInput:focus-visible { outline: 2px solid #8b5cf6; outline-offset: 2px; border-color: #8b5cf6; }
+.otpInput::placeholder { color: #c4b5fd; font-size: 22px; letter-spacing: 8px; }
+.passkeyField { display: flex; flex-direction: column; gap: 8px; margin-bottom: 6px; }
+.passkeyInput { height: 54px; border-radius: 18px; border: 1.5px solid #d5c5ee; background: white; color: #241052; font-size: 24px; font-weight: 800; text-align: center; letter-spacing: 10px; box-shadow: inset 0 2px 4px #4c1d950a, 0 1px 0 white; }
+.passkeyInput:focus-visible { outline: 2px solid #8b5cf6; outline-offset: 2px; border-color: #8b5cf6; }
+.passkeyInput::placeholder { color: #c4b5fd; font-size: 16px; letter-spacing: 4px; font-weight: 500; }
+.forgotPasskeyRow { display: flex; justify-content: flex-end; margin-top: -2px; margin-bottom: 4px; }
+.forgotPasskeyBtn { background: transparent; border: none; padding: 0; color: #7c3aed; font-size: 12px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.forgotPasskeyBtn:hover { color: #5b21b6; }
+.skipBtn { width: 100%; min-height: 44px; border-radius: 17px; font-size: 13px; font-weight: 700; color: #746184; background: transparent; border: 1px solid #d5c5ee; cursor: pointer; transition: all 0.2s ease; margin-top: 4px; display: grid; place-items: center; }
+.skipBtn:hover { background: #eee7fa; color: #4c1d95; }
+.passkeyHelper { font-size: 11px; color: #6a607c; line-height: 1.5; margin: -2px 0 6px 0; }
+.resendArea { display: flex; justify-content: center; align-items: center; min-height: 28px; margin-top: 4px; text-align: center; }
+.countdownText { font-size: 12px; color: #746184; }
+.countdownText strong { color: #6d28d9; font-weight: 700; }
+.resendBtn { background: transparent; border: none; color: #6d28d9; font-size: 12px; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; text-decoration: underline; text-underline-offset: 3px; }
+.resendBtn:hover { color: #4c1d95; }
+.resendBtn:disabled { opacity: 0.5; cursor: not-allowed; text-decoration: none; }
+.notice { color: #15803d; font-size: 12px; line-height: 1.5; text-align: center; }
+@media (max-width: 360px) { .header { padding: 28px 20px 18px; } .form { padding: 0 20px 22px; } .title { font-size: 24px; } }

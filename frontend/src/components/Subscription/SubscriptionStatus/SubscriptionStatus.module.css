@@ -1,0 +1,185 @@
+.subscriptionContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 4px;
+}
+
+.headerIcon {
+  font-size: 22px;
+}
+
+.title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0;
+  letter-spacing: 0.2px;
+  font-family: var(--font-li-ador), sans-serif;
+}
+
+.subscriptionBox {
+  position: relative;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  border: 1.5px solid #e2e8f0;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  overflow: hidden;
+}
+
+.subscriptionBox:hover {
+  transform: translateY(-3px);
+  border-color: #c4b5fd;
+  box-shadow: 0 10px 25px rgba(124, 58, 237, 0.12);
+}
+
+.boxHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.titleGroup {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cardIcon {
+  font-size: 22px;
+}
+
+.typeLabel {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: #0f172a;
+  font-family: var(--font-li-ador), sans-serif;
+}
+
+.activeBadge {
+  background: #dcfce7;
+  color: #15803d;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  border: 1px solid #bbf7d0;
+}
+
+.inactiveBadge {
+  background: #f1f5f9;
+  color: #64748b;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  border: 1px solid #e2e8f0;
+}
+
+.priceRow {
+  display: flex;
+  align-items: center;
+}
+
+.amountBadge {
+  display: inline-flex;
+  align-items: baseline;
+  background: #f3e8ff;
+  border: 1px solid #e9d5ff;
+  padding: 4px 14px;
+  border-radius: 14px;
+}
+
+.amount {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #7c3aed;
+  margin-right: 4px;
+}
+
+.duration {
+  font-size: 0.85rem;
+  color: #6b21a8;
+  font-weight: 600;
+}
+
+.features {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.featureItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #475569;
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+
+.checkIcon {
+  font-size: 14px;
+  color: #10b981;
+}
+
+.subscribeButton {
+  width: 100%;
+  padding: 12px 20px;
+  color: #ffffff;
+  border: none;
+  border-radius: 16px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 4px;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  font-family: var(--font-noto-bengali), sans-serif;
+}
+
+.subscribeButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+}
+
+.btnArrow {
+  font-size: 1.1rem;
+  transition: transform 0.2s ease;
+}
+
+.subscribeButton:hover .btnArrow {
+  transform: translateX(4px);
+}
+
+/* Button variants per service */
+.islamicBtn {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+}
+
+.tournamentBtn {
+  background: linear-gradient(135deg, #7c3aed 0%, #4f46e5 100%);
+}
+
+.sportsBtn {
+  background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
+}
+
+.mindBtn {
+  background: linear-gradient(135deg, #e11d48 0%, #be123c 100%);
+}

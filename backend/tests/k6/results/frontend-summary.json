@@ -1,0 +1,285 @@
+{
+    "metrics": {
+        "vus_max": {
+            "value": 100,
+            "min": 100,
+            "max": 100
+        },
+        "page_home_duration": {
+            "max": 1114.664315,
+            "p(90)": 802.9993946000002,
+            "p(95)": 855.6827022000001,
+            "avg": 408.3807175322792,
+            "min": 19.877912,
+            "med": 466.057503
+        },
+        "group_duration": {
+            "avg": 434.87037798260855,
+            "min": 3.763562,
+            "med": 489.78985,
+            "max": 1195.028705,
+            "p(90)": 838.5510178000001,
+            "p(95)": 910.6028158999998
+        },
+        "page_story_duration": {
+            "p(95)": 908.1146505,
+            "avg": 443.0703910197626,
+            "min": 24.971084,
+            "med": 521.766294,
+            "max": 1153.345662,
+            "p(90)": 838.5196246000002
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 3795,
+            "thresholds": {
+                "rate<0.02": false
+            },
+            "value": 0
+        },
+        "http_req_blocked": {
+            "max": 19.351169,
+            "p(90)": 0.000331,
+            "p(95)": 0.000371,
+            "avg": 0.2309232727272716,
+            "min": 0.000151,
+            "med": 0.00027
+        },
+        "http_req_tls_handshaking": {
+            "avg": 0.1667619059288538,
+            "min": 0,
+            "med": 0,
+            "max": 12.860209,
+            "p(90)": 0,
+            "p(95)": 0
+        },
+        "page_sitemap_duration": {
+            "avg": 386.4631921449274,
+            "min": 3.688191,
+            "med": 445.994622,
+            "max": 1073.49404,
+            "p(90)": 787.9320642000001,
+            "p(95)": 858.9544057000003
+        },
+        "checks": {
+            "passes": 7590,
+            "fails": 0,
+            "value": 1
+        },
+        "frontend_errors": {
+            "passes": 0,
+            "fails": 3795,
+            "thresholds": {
+                "rate<0.02": false
+            },
+            "value": 0
+        },
+        "data_sent": {
+            "count": 6125476,
+            "rate": 84014.7115598462
+        },
+        "http_req_sending": {
+            "avg": 0.031602412911725976,
+            "min": 0.019056,
+            "med": 0.029095,
+            "max": 0.149822,
+            "p(90)": 0.041088,
+            "p(95)": 0.050385
+        },
+        "data_received": {
+            "count": 813766173,
+            "rate": 11161308.982641496
+        },
+        "iteration_duration": {
+            "p(95)": 7801.881668000001,
+            "avg": 5523.760445909094,
+            "min": 2128.635035,
+            "med": 5687.673694,
+            "max": 9159.907268,
+            "p(90)": 7545.247930600001
+        },
+        "page_campaign_duration": {
+            "avg": 465.97426952371563,
+            "min": 17.740159,
+            "med": 542.0581585,
+            "max": 1194.674947,
+            "p(90)": 867.1242256,
+            "p(95)": 938.86293735
+        },
+        "vus": {
+            "value": 2,
+            "min": 2,
+            "max": 100
+        },
+        "http_req_duration": {
+            "min": 3.688191,
+            "med": 489.488391,
+            "max": 1194.674947,
+            "p(90)": 837.485419,
+            "p(95)": 909.8795739,
+            "avg": 433.9725679488802,
+            "thresholds": {
+                "p(95)<1500": false,
+                "p(99)<3000": false
+            }
+        },
+        "http_req_connecting": {
+            "p(95)": 0,
+            "avg": 0.06040486798418971,
+            "min": 0,
+            "med": 0,
+            "max": 7.909396,
+            "p(90)": 0
+        },
+        "http_req_waiting": {
+            "med": 468.01142,
+            "max": 1143.958928,
+            "p(90)": 806.3802105999999,
+            "p(95)": 877.7165359999999,
+            "avg": 410.41110007641646,
+            "min": 3.233613
+        },
+        "http_req_receiving": {
+            "med": 16.452148,
+            "max": 229.657549,
+            "p(90)": 54.53441099999999,
+            "p(95)": 62.01073529999999,
+            "avg": 23.52986545955214,
+            "min": 0.034145
+        },
+        "http_reqs": {
+            "count": 3795,
+            "rate": 52.050784358573324
+        },
+        "http_req_duration{expected_response:true}": {
+            "avg": 433.9725679488802,
+            "min": 3.688191,
+            "med": 489.488391,
+            "max": 1194.674947,
+            "p(90)": 837.485419,
+            "p(95)": 909.8795739
+        },
+        "iterations": {
+            "count": 759,
+            "rate": 10.410156871714666
+        }
+    },
+    "root_group": {
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {
+            "Home Page": {
+                "checks": {
+                    "home status is 200": {
+                        "name": "home status is 200",
+                        "path": "::Home Page::home status is 200",
+                        "id": "fd93f9211075689b39f928da77be050d",
+                        "passes": 759,
+                        "fails": 0
+                    },
+                    "home body has HTML": {
+                        "name": "home body has HTML",
+                        "path": "::Home Page::home body has HTML",
+                        "id": "242ff3349132c799a910e8cedaed341b",
+                        "passes": 759,
+                        "fails": 0
+                    }
+                },
+                "name": "Home Page",
+                "path": "::Home Page",
+                "id": "8a888daeec82c8cb596fdd3cfc2f9321",
+                "groups": {}
+            },
+            "Campaign 289 Landing": {
+                "groups": {},
+                "checks": {
+                        "campaign3 status is 200": {
+                            "name": "campaign3 status is 200",
+                            "path": "::Campaign 289 Landing::campaign3 status is 200",
+                            "id": "1b750b11e81f533061d8aae51d634b3f",
+                            "passes": 759,
+                            "fails": 0
+                        },
+                        "campaign3 body has content": {
+                            "id": "0dfda0e08c3c95744572fe693f9392e7",
+                            "passes": 759,
+                            "fails": 0,
+                            "name": "campaign3 body has content",
+                            "path": "::Campaign 289 Landing::campaign3 body has content"
+                        }
+                    },
+                "name": "Campaign 289 Landing",
+                "path": "::Campaign 289 Landing",
+                "id": "2b47c67a8cc1e97e4a0cfec9dbf7e39f"
+            },
+            "Canonical Campaign 282": {
+                "id": "d6bb4f360ba590de767abe0bc2f88302",
+                "groups": {},
+                "checks": {
+                        "canonical campaign status is 200": {
+                            "fails": 0,
+                            "name": "canonical campaign status is 200",
+                            "path": "::Canonical Campaign 282::canonical campaign status is 200",
+                            "id": "4f90bcfb179b86b5149fd97c7862d123",
+                            "passes": 759
+                        },
+                        "canonical campaign has content": {
+                            "name": "canonical campaign has content",
+                            "path": "::Canonical Campaign 282::canonical campaign has content",
+                            "id": "39bb7ea7d9bdcb1414797a96c9c364f9",
+                            "passes": 759,
+                            "fails": 0
+                        }
+                    },
+                "name": "Canonical Campaign 282",
+                "path": "::Canonical Campaign 282"
+            },
+            "Story Detail Page": {
+                "name": "Story Detail Page",
+                "path": "::Story Detail Page",
+                "id": "fa21c9b6eca0b0fa6dfb1471986e894a",
+                "groups": {},
+                "checks": {
+                        "story status is 200": {
+                            "name": "story status is 200",
+                            "path": "::Story Detail Page::story status is 200",
+                            "id": "220fc99f5d869418d0ef96946aeba4d9",
+                            "passes": 759,
+                            "fails": 0
+                        },
+                        "story body contains quiz or text": {
+                            "fails": 0,
+                            "name": "story body contains quiz or text",
+                            "path": "::Story Detail Page::story body contains quiz or text",
+                            "id": "78306a5e3767bee377432520878380e6",
+                            "passes": 759
+                        }
+                    }
+            },
+            "XML Sitemap Discovery": {
+                "id": "48e4c13959a41ce8dc5552c459fe3013",
+                "groups": {},
+                "checks": {
+                        "sitemap status is 200": {
+                            "name": "sitemap status is 200",
+                            "path": "::XML Sitemap Discovery::sitemap status is 200",
+                            "id": "9382e4322f81d10e780138c9e4b9aafe",
+                            "passes": 759,
+                            "fails": 0
+                        },
+                        "sitemap contains urlset": {
+                            "name": "sitemap contains urlset",
+                            "path": "::XML Sitemap Discovery::sitemap contains urlset",
+                            "id": "3d832ffded353d88aea3925128d79fa0",
+                            "passes": 759,
+                            "fails": 0
+                        }
+                    },
+                "name": "XML Sitemap Discovery",
+                "path": "::XML Sitemap Discovery"
+            }
+        },
+        "checks": {},
+        "name": ""
+    }
+}

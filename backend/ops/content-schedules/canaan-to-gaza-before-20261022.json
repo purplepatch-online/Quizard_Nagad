@@ -1,0 +1,452 @@
+[
+  {
+    "id": "15",
+    "title": "পর্ব ১: পবিত্র ভূমির ভূগোল ও কানআনের বহুমাত্রিক পরিচয়",
+    "slug": "canaan-geography-and-identity",
+    "category_slug": "canaan_to_gaza",
+    "status": "published",
+    "scheduled_at": null,
+    "published_at": "2026-10-06 18:37:42.436568",
+    "part": 1
+  },
+  {
+    "id": "16",
+    "title": "পর্ব ২: হযরত ইবরাহিম (আ.)-এর হিজরত ও বরকতময় ভূমিতে আগমন",
+    "slug": "ibrahim-migration-blessed-land",
+    "category_slug": "canaan_to_gaza",
+    "status": "published",
+    "scheduled_at": null,
+    "published_at": "2026-10-06 18:38:07.965006",
+    "part": 2
+  },
+  {
+    "id": "19",
+    "title": "পর্ব ৩: হযরত লুত (আ.) ও সমকালীন জর্ডান উপত্যকা এবং মৃত সাগর অঞ্চলের ইতিহাস",
+    "slug": "lut-jordan-valley-dead-sea",
+    "category_slug": "canaan_to_gaza",
+    "status": "published",
+    "scheduled_at": null,
+    "published_at": "2026-10-06 18:38:24.361957",
+    "part": 3
+  },
+  {
+    "id": "20",
+    "title": "পর্ব ৪: হযরত ইসহাক (আ.) ও হযরত ইয়াকুব (আ.): কানআন ভূমিতে বংশবৃদ্ধি ও নবুয়তি উত্তরাধিকার",
+    "slug": "ishaq-yaqub-canaan-lineage",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 11:13:00.000000",
+    "published_at": null,
+    "part": 4
+  },
+  {
+    "id": "21",
+    "title": "পর্ব ৫: হযরত ইউসুফ (আ.) এবং বনি ইসরাইলের মিশরে অভিবাসন: কানআন থেকে নীল উপত্যকায় তাওহিদের নবযাত্রা",
+    "slug": "005-yusuf-bani-israil-egypt-migration",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 17:14:00.000000",
+    "published_at": null,
+    "part": 5
+  },
+  {
+    "id": "22",
+    "title": "পর্ব ৬: মিশরে বনি ইসরাইলের দাসত্ব ও ফেরাউনের নির্যাতন: নীল নদের তীরে নিদারুণ শৃঙ্খল ও মুক্তির পূর্বলক্ষণ",
+    "slug": "006-bani-israil-slavery-pharaoh-persecution",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 17:16:00.000000",
+    "published_at": null,
+    "part": 6
+  },
+  {
+    "id": "23",
+    "title": "পর্ব ৭: হযরত মুসা (আ.)-এর নেতৃত্বে সিনাই প্রান্তর ও 'তিহ' ময়দানের ৪০ বছরের নির্বাসন: লোহিত সাগর পার থেকে প্রতিশ্রুত ভূমির দোরগোড়ায়",
+    "slug": "007-musa-sinai-wilderness-tih-exile",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 17:18:00.000000",
+    "published_at": null,
+    "part": 7
+  },
+  {
+    "id": "24",
+    "title": "পর্ব ৮: হযরত ইউশা ইবনে নুন (আ.) এবং পবিত্র ভূমিতে বনি ইসরাইলের ঐতিহাসিক প্রবেশ: জর্ডান নদী পার থেকে জেরিকোর দুর্গপ্রাচীর",
+    "slug": "008-yusha-ibn-nun-holy-land-entry",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 17:42:00.000000",
+    "published_at": null,
+    "part": 8
+  },
+  {
+    "id": "25",
+    "title": "পর্ব ৯: বিচারকদের যুগ এবং প্রাচীন ফিলিস্টিয়ানদের সাথে সংঘর্ষ: লৌহ যুগের সংঘাত ও তাবুতুস সাকিনাহর সংকট",
+    "slug": "009-era-of-judges-philistine-conflicts",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 17:52:00.000000",
+    "published_at": null,
+    "part": 9
+  },
+  {
+    "id": "26",
+    "title": "পর্ব ১০: তালুত ও জালুতের যুদ্ধ এবং হযরত দাউদ (আ.)-এর বীরত্ব: এলাহ উপত্যকার দ্বন্দ্ব ও ঐশী শক্তির বিজয়",
+    "slug": "010-talut-jalut-battle-dawud-valor",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 23:59:00.000000",
+    "published_at": null,
+    "part": 10
+  },
+  {
+    "id": "27",
+    "title": "পর্ব ১১: হযরত দাউদ (আ.)-এর শাসনকাল এবং জেরুজালেম জয়: ন্যায়বিচার, ঐশী রাজ্য ও কুদ্সের পুনর্জাগরণ",
+    "slug": "011-dawud-reign-jerusalem-conquest",
+    "category_slug": "bangladesh_current",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 23:11:00.000000",
+    "published_at": null,
+    "part": 11
+  },
+  {
+    "id": "28",
+    "title": "পর্ব ১২: হযরত সুলাইমান (আ.)-এর স্বর্ণযুগ এবং বাইতুল মুকাদ্দাস নির্মাণ: ঐশী প্রজ্ঞা, অতুলনীয় সাম্রাজ্য ও পবিত্র গৃহের প্রতিষ্ঠা",
+    "slug": "012-sulaiman-golden-age-bayt-al-maqdis",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 00:40:00.000000",
+    "published_at": null,
+    "part": 12
+  },
+  {
+    "id": "29",
+    "title": "পর্ব ১৩: সুলাইমান (আ.)-এর পরবর্তী রাজ্য বিভাজন: ঐক্যবদ্ধ রাজতন্ত্রের পতন এবং জুদাহ ও ইসরায়েল রাজ্যের সংঘাত",
+    "slug": "013-kingdom-division-israel-judah",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 07:24:00.000000",
+    "published_at": null,
+    "part": 13
+  },
+  {
+    "id": "30",
+    "title": "পর্ব ১৪: আসিরীয় আক্রমণ এবং উত্তর রাজ্যের পতন ও হারিয়ে যাওয়া দশ জাতি",
+    "slug": "014-assyrian-conquest-fall-of-israel",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 07:28:00.000000",
+    "published_at": null,
+    "part": 14
+  },
+  {
+    "id": "31",
+    "title": "পর্ব ১৫: ব্যবিলনীয় সম্রাট বখতেনাসর (নেবুচাদনেজার), জেরুজালেম ধ্বংস ও প্রথম নির্বাসন",
+    "slug": "015-nebuchadnezzar-jerusalem-destruction-babylonian-exile",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 07:31:00.000000",
+    "published_at": null,
+    "part": 15
+  },
+  {
+    "id": "32",
+    "title": "পর্ব ১৬: পারস্য সম্রাট সাইরাস দ্য গ্রেট, পারস্য শাসন ও ইহুদিদের প্রত্যাবাসন",
+    "slug": "016-cyrus-the-great-persian-rule-jewish-return",
+    "category_slug": "canaan_to_gaza",
+    "status": "published",
+    "scheduled_at": null,
+    "published_at": "2026-10-08 16:48:29.340610",
+    "part": 16
+  },
+  {
+    "id": "33",
+    "title": "পর্ব ১৭: আলেকজান্ডার দ্য গ্রেটের আগমন এবং হেলেনীয় সংস্কৃতির বিস্তার",
+    "slug": "017-alexander-the-great-hellenistic-culture-palestine",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 07:57:00.000000",
+    "published_at": null,
+    "part": 17
+  },
+  {
+    "id": "34",
+    "title": "পর্ব ১৮: ম্যাকাবীয় বিদ্রোহ এবং হাসমোনীয় রাজবংশের সংক্ষিপ্ত শাসন",
+    "slug": "018-maccabean-revolt-hasmonean-dynasty-palestine",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 07:59:00.000000",
+    "published_at": null,
+    "part": 18
+  },
+  {
+    "id": "35",
+    "title": "পর্ব ১৯: রোমান সাম্রাজ্যের আগমন: পম্পেই কর্তৃক জেরুজালেম অধিকার",
+    "slug": "019-roman-empire-pompey-conquest-jerusalem",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 07:59:00.000000",
+    "published_at": null,
+    "part": 19
+  },
+  {
+    "id": "36",
+    "title": "পর্ব ২০: হেরোদ দ্য গ্রেট, তার স্থাপত্য এবং সমকালীন ফিলিস্তিন সমাজ",
+    "slug": "020-herod-the-great-architecture-palestinian-society",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 08:01:00.000000",
+    "published_at": null,
+    "part": 20
+  },
+  {
+    "id": "37",
+    "title": "পর্ব ২১: হযরত জাকারিয়া (আ.) ও হযরত ইয়াহিয়া (আ.): নৈতিক পুনর্জাগরণ, আপসহীন সংগ্রাম ও শাহাদাত",
+    "slug": "021-zakariya-yahya-struggle-martyrdom",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 18:00:00.000000",
+    "published_at": null,
+    "part": 21
+  },
+  {
+    "id": "38",
+    "title": "পর্ব ২২: হযরত মারিয়াম (আ.) ও হযরত ঈসা (আ.): অলৌকিক জন্ম ও বায়তুল লাহামের ঐতিহাসিক প্রেক্ষাপট",
+    "slug": "022-maryam-isa-miraculous-birth-bethlehem",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 18:07:00.000000",
+    "published_at": null,
+    "part": 22
+  },
+  {
+    "id": "39",
+    "title": "পর্ব ২৩: হযরত ঈসা (আ.): তাওহিদের দাওয়াত, রোমান ষড়যন্ত্র ও আসমানে উত্তোলনের ঐতিহাসিক প্রেক্ষাপট",
+    "slug": "023-isa-dawah-roman-conspiracy-ascension",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 18:08:00.000000",
+    "published_at": null,
+    "part": 23
+  },
+  {
+    "id": "40",
+    "title": "পর্ব ২৪: ৭০ খ্রিষ্টাব্দের মহাবিপর্যয়: রোমান জেনারেল টাইটাস কর্তৃক জেরুজালেম অবরোধ ও দ্বিতীয় মন্দির ধ্বংস",
+    "slug": "024-siege-of-jerusalem-titus-destruction-second-temple",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 18:10:00.000000",
+    "published_at": null,
+    "part": 24
+  },
+  {
+    "id": "41",
+    "title": "পর্ব ২৫: বার কোখবা বিদ্রোহ (১৩২–১৩৫ খ্রি.): রোমানদের চূড়ান্ত প্রতিশোধ ও ফিলিস্তিনের ঐতিহাসিক রূপান্তর",
+    "slug": "025-bar-kokhba-revolt-roman-revenge-diaspora",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 18:12:00.000000",
+    "published_at": null,
+    "part": 25
+  },
+  {
+    "id": "42",
+    "title": "পর্ব ২৬: সম্রাট কনস্ট্যান্টিন, খ্রিস্টধর্মের বিস্তার ও চার্চ অব দ্য হোলি সেপালকার নির্মাণ",
+    "slug": "026-constantine-christianity-church-of-holy-sepulchre",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 13:10:00.000000",
+    "published_at": null,
+    "part": 26
+  },
+  {
+    "id": "43",
+    "title": "পর্ব ২৭: মিরাজ রজনী: মক্কা থেকে আল-আকসার নৈশভ্রমণ ও প্রথম কিবলার মর্যাদা",
+    "slug": "027-isra-miraj-journey-to-al-aqsa-first-qibla",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 14:11:00.000000",
+    "published_at": null,
+    "part": 27
+  },
+  {
+    "id": "44",
+    "title": "পর্ব ২৮: খলিফা আবু বকর (রা.)-এর যুগে শাম বিজয়ের সূচনা ও ইয়ারমুকের ঐতিহাসিক যুদ্ধ",
+    "slug": "028-abu-bakr-conquest-of-sham-battle-of-yarmouk",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 14:12:00.000000",
+    "published_at": null,
+    "part": 28
+  },
+  {
+    "id": "45",
+    "title": "পর্ব ২৯: খলিফা উমর (রা.)-এর জেরুজালেম প্রবেশ ও ঐতিহাসিক সন্ধিপত্র (উমরিয়া চুক্তি)",
+    "slug": "029-caliph-umar-entry-jerusalem-umariyya-covenant",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 14:14:00.000000",
+    "published_at": null,
+    "part": 29
+  },
+  {
+    "id": "46",
+    "title": "পর্ব ৩০: উমাইয়া খেলাফতের যুগে জেরুজালেম: আবদুল মালিক কর্তৃক কুব্বাতুস সাখরা নির্মাণ",
+    "slug": "030-umayyad-jerusalem-abd-al-malik-dome-of-the-rock",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 14:17:00.000000",
+    "published_at": null,
+    "part": 30
+  },
+  {
+    "id": "47",
+    "title": "পর্ব ৩১: আব্বাসীয় খেলাফত এবং ফিলিস্তিনের ধর্মীয়-সাংস্কৃতিক পরিবর্তন",
+    "slug": "031-abbasid-caliphate-palestine-religious-cultural-transformation",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 14:17:00.000000",
+    "published_at": null,
+    "part": 31
+  },
+  {
+    "id": "48",
+    "title": "পর্ব ৩৩: সুলতান নুরুদ্দিন জেনগি ও মিম্বারুল আকসার স্বপ্ন",
+    "slug": "033-nur-al-din-zengi-dream-of-al-aqsa-minbar",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 14:19:00.000000",
+    "published_at": null,
+    "part": 33
+  },
+  {
+    "id": "49",
+    "title": "পর্ব ৩৪: সুলতান সালাহউদ্দিন আইয়ুবি ও হিত্তিনের যুদ্ধ: বায়তুল মুকাদ্দাস পুনরুদ্ধার (১১৮৭ খ্রি.)",
+    "slug": "034-saladin-battle-of-hattin-liberation-of-jerusalem-1187",
+    "category_slug": "canaan_to_gaza",
+    "status": "published",
+    "scheduled_at": null,
+    "published_at": "2026-10-11 14:24:00.000000",
+    "part": 34
+  },
+  {
+    "id": "50",
+    "title": "পর্ব ৩৫: মামলুক সালতানাত, আইন জালুতের যুদ্ধ (মোঙ্গল প্রতিরোধ) ও ফিলিস্তিনের দীর্ঘ শান্তি",
+    "slug": "035-mamluk-sultanate-battle-of-ain-jalut-palestine-peace",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 14:24:00.000000",
+    "published_at": null,
+    "part": 35
+  },
+  {
+    "id": "51",
+    "title": "পর্ব ৩৬: অটোমান সুলতান সেলিম কর্তৃক ১৫১৬ সালে ফিলিস্তিন বিজয়",
+    "slug": "036-ottoman-sultan-selim-conquest-of-palestine-1516",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 14:30:00.000000",
+    "published_at": null,
+    "part": 36
+  },
+  {
+    "id": "52",
+    "title": "পর্ব ৩৭: সুলতান সুলাইমান দ্য ম্যাগনিফিসেন্ট ও জেরুজালেমের বর্তমান সুরম্য প্রাচীর নির্মাণ",
+    "slug": "037-sultan-suleiman-the-magnificent-walls-of-jerusalem",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 14:31:00.000000",
+    "published_at": null,
+    "part": 37
+  },
+  {
+    "id": "53",
+    "title": "পর্ব ৩৮: অটোমান যুগে চার শতাব্দীব্যাপী মুসলিম-খ্রিস্টান-ইহুদি সহাবস্থান ('মিলেত' পদ্ধতি)",
+    "slug": "038-ottoman-era-four-centuries-millet-system-coexistence",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 14:52:00.000000",
+    "published_at": null,
+    "part": 38
+  },
+  {
+    "id": "54",
+    "title": "পর্ব ৩৯: নেপোলিয়ন বোনাপার্টের ফিলিস্তিন অভিযান (১৭৯৯ খ্রি.) ও আক্কা দুর্গে ব্যর্থ অবরোধ",
+    "slug": "039-napoleon-bonaparte-palestine-campaign-siege-of-acre-1799",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 14:53:00.000000",
+    "published_at": null,
+    "part": 39
+  },
+  {
+    "id": "55",
+    "title": "পর্ব ৪০: মিশরের মুহাম্মদ আলী পাশা ও ইব্রাহিম পাশার ফিলিস্তিন নিয়ন্ত্রণ (১৮৩১–১৮৪০)",
+    "slug": "040-muhammad-ali-ibrahim-pasha-palestine-control-1831-1840",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 14:58:00.000000",
+    "published_at": null,
+    "part": 40
+  },
+  {
+    "id": "56",
+    "title": "পর্ব ৪১: ইউরোপে ইহুদি বিদ্বেষ (অ্যান্টি-সেমিটিজম) ও পূর্ব ইউরোপে পোগ্রোমের ঢেউ",
+    "slug": "041-european-anti-semitism-eastern-europe-pogroms-wave",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 14:59:00.000000",
+    "published_at": null,
+    "part": 41
+  },
+  {
+    "id": "57",
+    "title": "পর্ব ৪২: থিওডোর হার্জেল ও আধুনিক রাজনৈতিক জায়নবাদের জন্ম",
+    "slug": "042-theodor-herzl-birth-of-modern-political-zionism",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 15:00:00.000000",
+    "published_at": null,
+    "part": 42
+  },
+  {
+    "id": "58",
+    "title": "পর্ব ৪৩: প্রথম জায়নিস্ট কংগ্রেস (বাসেল, ১৮৯৭): 'একটি ভূমির জন্য মানুষ, মানুষের জন্য একটি ভূমি' মিথ",
+    "slug": "043-first-zionist-congress-basel-1897-myth-land-without-people",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 15:02:00.000000",
+    "published_at": null,
+    "part": 43
+  },
+  {
+    "id": "59",
+    "title": "পর্ব ৪৪: সুলতান দ্বিতীয় আব্দুল হামিদ ও থিওডোর হার্জেলের গোপন প্রস্তাব প্রত্যাখ্যান",
+    "slug": "044-sultan-abdul-hamid-ii-rejection-theodor-herzl-secret-proposal",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 15:03:00.000000",
+    "published_at": null,
+    "part": 44
+  },
+  {
+    "id": "60",
+    "title": "পর্ব ৪৫: ইহুদি জাতীয় তহবিল (JNF) গঠন ও ফিলিস্তিনে প্রাথমিক ভূমি দখল কৌশল",
+    "slug": "045-jewish-national-fund-jnf-early-land-acquisition-strategies",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 15:04:00.000000",
+    "published_at": null,
+    "part": 45
+  },
+  {
+    "id": "61",
+    "title": "পর্ব ৪৬: প্রথম ও দ্বিতীয় 'আলিয়াহ' (ইহুদি অভিবাসন ঢেউ) এবং কিবুতজ ব্যবস্থার সূচনা",
+    "slug": "046-first-second-aliyah-jewish-immigration-kibbutz-movement",
+    "category_slug": "canaan_to_gaza",
+    "status": "draft",
+    "scheduled_at": "2026-10-15 15:05:00.000000",
+    "published_at": null,
+    "part": 46
+  }
+]

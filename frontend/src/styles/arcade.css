@@ -1,0 +1,245 @@
+/*
+ * Arcade look shared by the SMS code screen, the payment success popup and the GAME OVER page.
+ * Plain global classes (prefix "arc-") so every component can use them. Works from 320 px up and
+ * respects prefers-reduced-motion.
+ */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+:root {
+  --arc-bg: #0b0620;
+  --arc-panel: #140b33;
+  --arc-cyan: #22e3ff;
+  --arc-pink: #ff3fd0;
+  --arc-gold: #ffd23f;
+  --arc-red: #ff3b5c;
+  --arc-text: #f4f1ff;
+  --arc-muted: #b7acd9;
+  --arc-pixel: 'Press Start 2P', ui-monospace, 'Courier New', monospace;
+}
+
+/* ---------- cabinet card ---------- */
+.arc-cabinet {
+  position: relative;
+  width: min(100%, 420px);
+  margin: 0 auto;
+  padding: 22px 18px 20px;
+  border-radius: 18px;
+  background:
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, .03) 0 2px, transparent 2px 4px),
+    radial-gradient(120% 80% at 50% 0%, #2a1170 0%, var(--arc-panel) 55%, var(--arc-bg) 100%);
+  border: 2px solid var(--arc-cyan);
+  box-shadow: 0 0 0 2px rgba(255, 63, 208, .35), 0 0 22px rgba(34, 227, 255, .45), inset 0 0 24px rgba(34, 227, 255, .18);
+  color: var(--arc-text);
+  text-align: center;
+  overflow: hidden;
+}
+
+.arc-eyebrow {
+  font-family: var(--arc-pixel);
+  font-size: 10px;
+  letter-spacing: .12em;
+  color: var(--arc-pink);
+  text-shadow: 0 0 8px rgba(255, 63, 208, .8);
+}
+
+.arc-title {
+  margin: 10px 0 6px;
+  font-family: var(--arc-pixel);
+  font-size: clamp(14px, 4.6vw, 18px);
+  line-height: 1.5;
+  color: var(--arc-cyan);
+  text-shadow: 0 0 10px rgba(34, 227, 255, .9);
+}
+
+.arc-text { margin: 0 0 14px; font-size: 14px; line-height: 1.6; color: var(--arc-muted); }
+.arc-text strong { color: var(--arc-text); }
+
+/* ---------- 6 digit boxes drawn over one real input ---------- */
+.arc-code {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: clamp(5px, 1.8vw, 9px);
+  margin: 8px auto 6px;
+  max-width: 340px;
+}
+
+/* The real input covers the boxes: typing, paste and SMS autofill all go into it. */
+.arc-code input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  font-size: 16px; /* stops iOS zoom */
+  letter-spacing: 2em;
+  color: transparent;
+  caret-color: transparent;
+  background: transparent;
+  border: 0;
+  z-index: 2;
+}
+
+.arc-box {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 4 / 5;
+  border-radius: 9px;
+  font-family: var(--arc-pixel);
+  font-size: clamp(16px, 5.5vw, 22px);
+  color: var(--arc-text);
+  background: rgba(10, 4, 30, .85);
+  border: 2px solid rgba(34, 227, 255, .35);
+  box-shadow: inset 0 0 10px rgba(34, 227, 255, .12);
+  transition: border-color .15s, box-shadow .15s, transform .15s;
+}
+
+.arc-box.is-filled { border-color: var(--arc-cyan); box-shadow: 0 0 10px rgba(34, 227, 255, .7), inset 0 0 10px rgba(34, 227, 255, .25); }
+.arc-box.is-active { border-color: var(--arc-pink); box-shadow: 0 0 12px rgba(255, 63, 208, .85); }
+.arc-box.is-active::after { content: ''; width: 2px; height: 50%; background: var(--arc-pink); animation: arc-blink 1s steps(1) infinite; }
+.arc-code.is-error .arc-box { border-color: var(--arc-red); box-shadow: 0 0 10px rgba(255, 59, 92, .7); animation: arc-shake .3s; }
+
+.arc-message { min-height: 20px; margin: 6px 0 2px; font-size: 13px; color: var(--arc-red); }
+.arc-notice { margin: 4px 0; font-size: 13px; color: var(--arc-cyan); }
+
+/* ---------- buttons ---------- */
+.arc-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 52px;
+  margin-top: 12px;
+  padding: 12px 16px;
+  border: 0;
+  border-radius: 12px;
+  font-family: var(--arc-pixel);
+  font-size: 13px;
+  letter-spacing: .06em;
+  color: #1a0b00;
+  background: linear-gradient(180deg, #fff27a 0%, var(--arc-gold) 55%, #e6a700 100%);
+  box-shadow: 0 5px 0 #a06d00, 0 0 18px rgba(255, 210, 63, .55);
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform .08s, box-shadow .08s, filter .15s;
+}
+.arc-btn:active { transform: translateY(4px); box-shadow: 0 1px 0 #a06d00, 0 0 12px rgba(255, 210, 63, .4); }
+.arc-btn:disabled { filter: grayscale(.8) brightness(.7); cursor: not-allowed; box-shadow: none; }
+.arc-btn:focus-visible, .arc-ghost:focus-visible { outline: 3px solid var(--arc-cyan); outline-offset: 3px; }
+
+.arc-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 44px;
+  margin-top: 10px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 2px solid rgba(34, 227, 255, .55);
+  background: transparent;
+  font-family: var(--arc-pixel);
+  font-size: 10px;
+  letter-spacing: .06em;
+  color: var(--arc-cyan);
+  cursor: pointer;
+  text-decoration: none;
+}
+.arc-ghost:disabled { opacity: .55; cursor: not-allowed; }
+
+.arc-link { background: none; border: 0; color: var(--arc-muted); font-size: 12px; text-decoration: underline; cursor: pointer; }
+
+/* ---------- overlay (success popup / game over page) ---------- */
+.arc-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: rgba(5, 2, 16, .82);
+  backdrop-filter: blur(3px);
+}
+
+.arc-page {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 24px 14px;
+  background: radial-gradient(100% 70% at 50% 0%, #2a0b3a 0%, var(--arc-bg) 70%);
+}
+
+/* ---------- success: gold glow, trophy, falling coins ---------- */
+.arc-cabinet.is-gold {
+  border-color: var(--arc-gold);
+  box-shadow: 0 0 0 2px rgba(255, 210, 63, .35), 0 0 34px rgba(255, 210, 63, .6), inset 0 0 24px rgba(255, 210, 63, .2);
+}
+.arc-cabinet.is-gold .arc-title { color: var(--arc-gold); text-shadow: 0 0 12px rgba(255, 210, 63, .95); }
+
+.arc-trophy { font-size: 56px; line-height: 1; filter: drop-shadow(0 0 14px rgba(255, 210, 63, .9)); animation: arc-bob 1.6s ease-in-out infinite; }
+
+.arc-coins { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.arc-coins span {
+  position: absolute;
+  top: -24px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #fff6b0, var(--arc-gold) 55%, #b97f00);
+  box-shadow: 0 0 6px rgba(255, 210, 63, .8);
+  animation: arc-fall 2.4s linear infinite;
+}
+
+.arc-btn.is-pulse { animation: arc-pulse 1.1s ease-in-out infinite; }
+
+.arc-bar { height: 8px; margin-top: 14px; border-radius: 99px; background: rgba(255, 255, 255, .1); overflow: hidden; }
+.arc-bar > i { display: block; height: 100%; width: 100%; transform-origin: left; background: linear-gradient(90deg, var(--arc-gold), #fff27a); animation: arc-drain var(--arc-ms, 3000ms) linear forwards; }
+
+/* ---------- failure: red neon glitch ---------- */
+.arc-cabinet.is-red {
+  border-color: var(--arc-red);
+  box-shadow: 0 0 0 2px rgba(255, 59, 92, .3), 0 0 30px rgba(255, 59, 92, .55), inset 0 0 24px rgba(255, 59, 92, .18);
+}
+.arc-gameover {
+  position: relative;
+  margin: 8px 0 14px;
+  font-family: var(--arc-pixel);
+  font-size: clamp(24px, 9vw, 36px);
+  line-height: 1.2;
+  color: var(--arc-red);
+  text-shadow: 0 0 10px rgba(255, 59, 92, .95), 0 0 22px rgba(255, 59, 92, .6);
+}
+.arc-gameover::before, .arc-gameover::after {
+  content: attr(data-text);
+  position: absolute;
+  inset: 0;
+  opacity: .75;
+}
+.arc-gameover::before { color: var(--arc-cyan); animation: arc-glitch 2.2s infinite steps(2); clip-path: inset(0 0 55% 0); }
+.arc-gameover::after { color: var(--arc-pink); animation: arc-glitch 1.7s infinite reverse steps(2); clip-path: inset(55% 0 0 0); }
+
+.arc-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.arc-row .arc-btn, .arc-row .arc-ghost { margin-top: 12px; }
+
+@keyframes arc-blink { 50% { opacity: 0; } }
+@keyframes arc-shake { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+@keyframes arc-bob { 50% { transform: translateY(-6px); } }
+@keyframes arc-fall { to { transform: translateY(520px) rotate(360deg); } }
+@keyframes arc-pulse { 50% { transform: scale(1.04); box-shadow: 0 5px 0 #a06d00, 0 0 30px rgba(255, 210, 63, .9); } }
+@keyframes arc-drain { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+@keyframes arc-glitch {
+  0%, 100% { transform: translate(0); }
+  20% { transform: translate(-3px, 1px); }
+  40% { transform: translate(3px, -1px); }
+  60% { transform: translate(-2px, 0); }
+  80% { transform: translate(2px, 1px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .arc-trophy, .arc-coins span, .arc-btn.is-pulse, .arc-gameover::before, .arc-gameover::after,
+  .arc-box.is-active::after, .arc-code.is-error .arc-box { animation: none !important; }
+  .arc-coins { display: none; }
+  .arc-bar > i { animation-duration: var(--arc-ms, 3000ms); }
+}
