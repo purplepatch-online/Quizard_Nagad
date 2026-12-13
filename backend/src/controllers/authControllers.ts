@@ -473,8 +473,16 @@ export const customLogin = async (c: Context) => {
   }
 }
 
-const clientIp = (c: Context) =>
-  c.req.header('x-forwarded-for')?.split(',')[0]?.trim() || c.req.header('x-real-ip') || 'unknown'
+/**
+ * The player's IP for the per-IP limit. Login calls arrive from the frontend server, which passes the player's
+ * IP with a shared relay key; otherwise use X-Real-IP from nginx (the client cannot set it).
+ */
+const clientIp = (c: Context) => {
+  const relayKey = process.env.OTP_RELAY_SECRET
+  const relayed = c.req.header('x-quizard-client-ip')
+  if (relayKey && relayed && c.req.header('x-quizard-relay-key') === relayKey) return relayed.trim()
+  return c.req.header('x-real-ip')?.trim() || c.req.header('x-forwarded-for')?.split(',').pop()?.trim() || 'unknown'
+}
 
 /** Login code check. The code is compared as an HMAC; 5 wrong tries end the code. */
 export const verifyOtp = async (c: Context) => {

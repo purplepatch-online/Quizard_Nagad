@@ -1,10 +1,19 @@
 'use server'
 
-import { cookies } from 'next/headers'
+import { cookies, headers as requestHeaders } from 'next/headers'
 import { post, get_with_token } from './action'
 import { normalizePhone } from './referral'
 
 const PORTAL = 15
+
+/** Passes the player's IP to the backend's per-IP limit (login calls come from this server, not the browser). */
+async function relayHeaders(extra = {}) {
+  const secret = process.env.OTP_RELAY_SECRET
+  if (!secret) return extra
+  const h = await requestHeaders()
+  const ip = h.get('x-real-ip') || h.get('x-forwarded-for')?.split(',').pop()?.trim()
+  return ip ? { ...extra, 'X-Quizard-Client-IP': ip, 'X-Quizard-Relay-Key': secret } : extra
+}
 const AUTH_COOKIE_MAX_AGE = 60 * 60 * 24 * 30 // stay signed in for 30 days on this device
 
 /**
@@ -40,7 +49,8 @@ export async function login(prevState, formData) {
       qcid: formData.get('qcid')?.toString() || prevState?.qcid || null,
       campaign_visit_id: formData.get('campaign_visit_id')?.toString() || (await cookies()).get('campaign_visit')?.value || null,
       referCode,
-    }
+    },
+    await relayHeaders()
   )
 
   // [FEATURE PAUSED - COST OPTIMIZATION: Uncomment after approval]
@@ -197,7 +207,7 @@ export async function verifyOtp(prevState, formData) {
       otp,
       portal: PORTAL,
     },
-    headers
+    await relayHeaders(headers)
   )
 
   if (response.error || !response.token) {
@@ -268,7 +278,7 @@ export async function resendOtp(payload) {
       msisdn: cleanMsisdn,
       portal: PORTAL,
     },
-    headers
+    await relayHeaders(headers)
   )
 
   if (response.error) {
