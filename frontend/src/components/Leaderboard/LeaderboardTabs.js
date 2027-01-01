@@ -46,7 +46,6 @@ const LEGACY_CATEGORIES = [
       { key: "leaderboard_w_tournament", label: "উইকলি স্কোর" },
       { key: "winner_y_tournament", label: "গতদিনের উইনার" },
       { key: "winner_tournament", label: "গতসপ্তাহের উইনার" },
-      { key: "winner_t_tournament", label: "টুর্নামেন্ট টপ স্কোরার" },
     ],
   },
 ];

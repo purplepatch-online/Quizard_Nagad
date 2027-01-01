@@ -56,13 +56,13 @@ export default function NewLeaderboardContainer({ setActiveLeaderboardName, acti
       leaderboardNavigationName = { topName: 'স্পোর্টস কুইজ অ্যারেনা', subName: [{ winner_y_weekly: 'গতদিনের উইনার' }, { winner_weekly: 'গতসপ্তাহের উইনার' }] };
       break;
     case 'winner_tournament':
-      leaderboardNavigationName = { topName: 'কুইজ টুর্নামেন্ট', subName: [{ winner_y_tournament: 'গতদিনের উইনার' }, { winner_tournament: 'গতসপ্তাহের উইনার' }, { winner_t_tournament: 'টুর্নামেন্ট টপ স্কোরার' }] };
+      leaderboardNavigationName = { topName: 'কুইজ টুর্নামেন্ট', subName: [{ winner_y_tournament: 'গতদিনের উইনার' }, { winner_tournament: 'গতসপ্তাহের উইনার' }] };
       break;
     case 'winner_t_tournament':
-      leaderboardNavigationName = { topName: 'কুইজ টুর্নামেন্ট', subName: [{ winner_y_tournament: 'গতদিনের উইনার' }, { winner_tournament: 'গতসপ্তাহের উইনার' }, { winner_t_tournament: 'টুর্নামেন্ট টপ স্কোরার' }] };
+      leaderboardNavigationName = { topName: 'কুইজ টুর্নামেন্ট', subName: [{ winner_y_tournament: 'গতদিনের উইনার' }, { winner_tournament: 'গতসপ্তাহের উইনার' }] };
       break;
     case 'winner_y_tournament':
-      leaderboardNavigationName = { topName: 'কুইজ টুর্নামেন্ট', subName: [{ winner_y_tournament: 'গতদিনের উইনার' }, { winner_tournament: 'গতসপ্তাহের উইনার' }, { winner_t_tournament: 'টুর্নামেন্ট টপ স্কোরার' }] };
+      leaderboardNavigationName = { topName: 'কুইজ টুর্নামেন্ট', subName: [{ winner_y_tournament: 'গতদিনের উইনার' }, { winner_tournament: 'গতসপ্তাহের উইনার' }] };
       break;
     case 'winner_bcs':
       leaderboardNavigationName = { topName: 'মাইন্ড মাস্টার্স কুইজ', subName: [{ winner_y_bcs: 'গতদিনের উইনার' }, { winner_bcs: 'গতসপ্তাহের উইনার' }] };

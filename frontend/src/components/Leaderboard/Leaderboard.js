@@ -33,7 +33,6 @@ const CATEGORY_TABS = {
     "leaderboard_w_tournament",
     "winner_y_tournament",
     "winner_tournament",
-    "winner_t_tournament",
   ],
 };
 
